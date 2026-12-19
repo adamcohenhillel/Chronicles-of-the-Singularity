@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light;
+
   --bg: #fcfbf9;
   --surface: #f4f2ee;
   --text: #18181b;
@@ -8,7 +10,7 @@
   --accent-hover: #193f94;
   --code-bg: #f3f1ec;
 
-  /* Rouge syntax colors (light) */
+  /* Rouge syntax colors */
   --hl-comment: #6e7781;
   --hl-keyword: #9a3412;
   --hl-string: #166534;
@@ -21,27 +23,6 @@
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
 
   --measure: 680px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1014;
-    --surface: #161920;
-    --text: #e7e9ee;
-    --text-muted: #98a0ae;
-    --border: #252a34;
-    --accent: #7aa2ff;
-    --accent-hover: #a1beff;
-    --code-bg: #151921;
-
-    /* Rouge syntax colors (dark) */
-    --hl-comment: #8b949e;
-    --hl-keyword: #ff9e64;
-    --hl-string: #9ece6a;
-    --hl-number: #7aa2f7;
-    --hl-func: #bb9af7;
-    --hl-name: #e7e9ee;
-  }
 }
 
 *,

@@ -2,6 +2,14 @@
   <div class="container footer-inner">
     <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
     <p class="footer-links">
+      {% if site.x_url %}
+      <a href="{{ site.x_url }}" target="_blank" rel="noopener noreferrer">X</a>
+      <span aria-hidden="true">&middot;</span>
+      {% endif %}
+      {% if site.youtube_url %}
+      <a href="{{ site.youtube_url }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <span aria-hidden="true">&middot;</span>
+      {% endif %}
       {% if site.repository %}
       <a href="https://github.com/{{ site.repository }}" target="_blank" rel="noopener noreferrer">GitHub</a>
       <span aria-hidden="true">&middot;</span>

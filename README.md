@@ -4,18 +4,20 @@ Source repository for [singularitychronicles.com](https://singularitychronicles.
 
 ## Repository layout
 
-- `_posts/` — Published Jekyll blog posts (`YYYY-MM-DD-slug.md`)
-- `_drafts/` — Work-in-progress posts (not built unless `--drafts` is passed)
-- `_layouts/`, `_includes/`, `assets/` — Minimal custom Jekyll theme (light/dark mode, RSS, SEO, syntax highlighting, optional KaTeX math)
-- `research/` — Direct ongoing research (excluded from the Jekyll build and Pages deploys)
-- `CNAME` — Custom domain (`singularitychronicles.com`)
-- `.github/workflows/pages.yml` — GitHub Actions workflow that builds and deploys the site
+- `research/` — Direct ongoing research (notes, scripts, notebooks, data). Never triggers website deploys.
+- `website/` — Jekyll static site deployed to [singularitychronicles.com](https://singularitychronicles.com):
+  - `website/_posts/` — Published blog posts (`YYYY-MM-DD-slug.md`)
+  - `website/_drafts/` — Work-in-progress posts
+  - `website/_layouts/`, `website/_includes/`, `website/assets/` — Minimal custom light-mode theme (RSS, SEO, syntax highlighting, optional KaTeX math)
+  - `website/CNAME` — Custom domain (`singularitychronicles.com`)
+- `.github/workflows/pages.yml` — GitHub Actions workflow that builds `website/` and deploys to GitHub Pages
 
 ## Local development
 
-Install dependencies locally (stored in `vendor/bundle`):
+Install dependencies locally (stored in `website/vendor/bundle`):
 
 ```bash
+cd website
 bundle config set --local path vendor/bundle
 bundle install
 ```
@@ -23,12 +25,14 @@ bundle install
 Run the local server with live reload:
 
 ```bash
+cd website
 bundle exec jekyll serve --livereload
 ```
 
 Include drafts while writing:
 
 ```bash
+cd website
 bundle exec jekyll serve --livereload --drafts
 ```
 
@@ -36,7 +40,7 @@ The site is served at `http://127.0.0.1:4000`.
 
 ## Writing a new post
 
-Create a file in `_posts/` named `YYYY-MM-DD-short-slug.md`:
+Create a file in `website/_posts/` named `YYYY-MM-DD-short-slug.md`:
 
 ```markdown
 ---
@@ -55,7 +59,7 @@ Set `math: true` to load KaTeX math rendering (`$...$` and `$$...$$`) for that p
 
 ## Publishing to GitHub Pages (`singularitychronicles.com`)
 
-1. Push this repository to `main` on GitHub.
+1. Push changes under `website/` to `main` on GitHub.
 2. Open **Settings → Pages** in the GitHub repository:
    - Under **Build and deployment → Source**, select **GitHub Actions**.
    - Under **Custom domain**, enter `singularitychronicles.com` and save.

@@ -2,7 +2,7 @@
 
 This directory holds direct, ongoing research: notes, experiments, scripts, notebooks, and data.
 
-Jekyll excludes `research/` in `_config.yml`, and the GitHub Pages workflow ignores commits that only touch `research/**`. Raw artifacts and code will not break the site build or be published to `singularitychronicles.com` until you write a post in `_posts/`.
+The Jekyll site lives separately in `website/`, and the GitHub Pages workflow only triggers on changes under `website/`. Raw artifacts and code will not break the site build or be published to `singularitychronicles.com` until you write a post in `website/_posts/`.
 
 ## Suggested structure
 

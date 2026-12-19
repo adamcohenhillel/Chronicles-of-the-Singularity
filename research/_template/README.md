@@ -2,7 +2,7 @@
 
 - **Status:** active | paused | concluded
 - **Started:** YYYY-MM-DD
-- **Related post:** *(optional link to `_posts/...` once published)*
+- **Related post:** *(optional link to `website/_posts/...` once published)*
 
 ## Question
 

@@ -13,9 +13,9 @@ This blog is a simple, durable place to document my exploration throughout the s
 
 Everything lives in one GitHub repository:
 
-- **`_posts/`** holds published blog entries like this one.
-- **`_drafts/`** holds posts in progress (previewed locally with `bundle exec jekyll serve --drafts`).
-- **`research/`** holds raw, ongoing research — notes, scripts, notebooks, and data — excluded from the static site build so unfinished artifacts never break deployment.
+- **`website/_posts/`** holds published blog entries like this one.
+- **`website/_drafts/`** holds posts in progress (previewed locally from `website/` with `bundle exec jekyll serve --drafts`).
+- **`research/`** holds raw, ongoing research — notes, scripts, notebooks, and data — kept completely separate from the static site build so unfinished artifacts never break deployment.
 
 When a post draws from an active line of research, setting `research_path` in the front matter links directly to the corresponding folder in the repository.
 
