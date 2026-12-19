@@ -1,1 +1,74 @@
-# Chronicles-of-the-Singularity
+# Chronicles of the Singularity
+
+Source repository for [singularitychronicles.com](https://singularitychronicles.com) and ongoing research notes.
+
+## Repository layout
+
+- `_posts/` — Published Jekyll blog posts (`YYYY-MM-DD-slug.md`)
+- `_drafts/` — Work-in-progress posts (not built unless `--drafts` is passed)
+- `_layouts/`, `_includes/`, `assets/` — Minimal custom Jekyll theme (light/dark mode, RSS, SEO, syntax highlighting, optional KaTeX math)
+- `research/` — Direct ongoing research (excluded from the Jekyll build and Pages deploys)
+- `CNAME` — Custom domain (`singularitychronicles.com`)
+- `.github/workflows/pages.yml` — GitHub Actions workflow that builds and deploys the site
+
+## Local development
+
+Install dependencies locally (stored in `vendor/bundle`):
+
+```bash
+bundle config set --local path vendor/bundle
+bundle install
+```
+
+Run the local server with live reload:
+
+```bash
+bundle exec jekyll serve --livereload
+```
+
+Include drafts while writing:
+
+```bash
+bundle exec jekyll serve --livereload --drafts
+```
+
+The site is served at `http://127.0.0.1:4000`.
+
+## Writing a new post
+
+Create a file in `_posts/` named `YYYY-MM-DD-short-slug.md`:
+
+```markdown
+---
+title: "Your Post Title"
+date: 2026-12-19 12:00:00 +0000
+summary: "Optional one-sentence summary shown on the home page."
+tags: [topic-one, topic-two]
+research_path: research/optional-folder
+math: false
+---
+
+Post content in Markdown.
+```
+
+Set `math: true` to load KaTeX math rendering (`$...$` and `$$...$$`) for that post.
+
+## Publishing to GitHub Pages (`singularitychronicles.com`)
+
+1. Push this repository to `main` on GitHub.
+2. Open **Settings → Pages** in the GitHub repository:
+   - Under **Build and deployment → Source**, select **GitHub Actions**.
+   - Under **Custom domain**, enter `singularitychronicles.com` and save.
+3. Add these DNS records at your domain registrar:
+
+   | Type | Host / Name | Value |
+   | --- | --- | --- |
+   | `A` | `@` | `185.199.108.153` |
+   | `A` | `@` | `185.199.109.153` |
+   | `A` | `@` | `185.199.110.153` |
+   | `A` | `@` | `185.199.111.153` |
+   | `CNAME` | `www` | `adamcohenhillel.github.io` |
+
+   Optional IPv6 (`AAAA` records for `@`): `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`.
+
+4. After DNS propagates, return to **Settings → Pages** and enable **Enforce HTTPS**.

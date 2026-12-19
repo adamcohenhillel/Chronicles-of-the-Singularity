@@ -1,0 +1,26 @@
+# Jekyll build output and cache
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler / Ruby local installs
+vendor/
+.bundle/
+Gemfile.lock
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Common research scratch artifacts (keep deliberate data/notebooks tracked)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

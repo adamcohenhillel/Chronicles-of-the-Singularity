@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+    <p class="footer-links">
+      {% if site.repository %}
+      <a href="https://github.com/{{ site.repository }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span aria-hidden="true">&middot;</span>
+      {% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</footer>

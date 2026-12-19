@@ -1,0 +1,55 @@
+# Chronicles of the Singularity — Jekyll configuration
+
+title: Chronicles of the Singularity
+tagline: Field notes and ongoing research exploring the singularity.
+description: >-
+  A personal blog and research log documenting explorations, experiments,
+  and observations throughout the singularity.
+
+url: "https://singularitychronicles.com"
+baseurl: ""
+
+author:
+  name: Adam Cohen Hillel
+  github: adamcohenhillel
+
+repository: adamcohenhillel/Chronicles-of-the-Singularity
+research_url: "https://github.com/adamcohenhillel/Chronicles-of-the-Singularity/tree/main/research"
+
+permalink: /posts/:year/:month/:day/:title/
+timezone: UTC
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Adam Cohen Hillel"
+
+# Keep raw research files, scripts, notebooks, and local tooling out of the built site.
+exclude:
+  - research/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/
+  - .github/
+  - .gitignore
+  - node_modules/
