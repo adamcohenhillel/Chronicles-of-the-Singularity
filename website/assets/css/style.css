@@ -552,7 +552,9 @@ pre code {
   pointer-events: none;
 }
 
-.folio input:not(:checked) ~ .folio-frame svg {
+.folio input:not(:checked) ~ .folio-frame svg.pair-marks,
+#doubling:not(:checked) ~ .folio-frame .double-gaps,
+#steady:not(:checked) ~ .folio-frame .unit-gaps {
   display: none;
 }
 
@@ -565,4 +567,35 @@ pre code {
 
 .reading-test[open] summary {
   margin-bottom: 0.8rem;
+}
+
+.prose .pellet-scale {
+  max-width: 30rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.pellet-scale figcaption {
+  text-align: left;
+}
+
+.pellet-scale img {
+  width: 52%;
+  margin-inline: auto;
+}
+
+#doubling { accent-color: #a33714; }
+#doubling + label { color: #a33714; margin-right: 0.5rem; }
+#steady { accent-color: #006454; }
+#steady + label { color: #006454; }
+
+@media (max-width: 480px) {
+  .prose th,
+  .prose td {
+    padding: 0.45rem 0.35rem;
+  }
+
+  .pellet-scale label {
+    font-size: 0.84rem;
+  }
 }

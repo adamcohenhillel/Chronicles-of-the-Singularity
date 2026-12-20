@@ -38,7 +38,7 @@ That gives us a list of six entries, **3, 4, 5, 5, 6, 7**. On the sheet just bel
   <label for="pair-guide">Mark the repeated pairs</label>
   <a class="folio-frame" href="https://teche.museogalileo.it/iiif/2/Codici__ATLH__z__ATL.0366.1.jpg/815,1155,520,405/1300,/!0/default.jpg">
     <img src="{{ '/assets/images/leonardo/fives.jpg' | relative_url }}" width="1300" height="1013" loading="lazy" alt="At upper left, two stacks read as 3 over 5. Below the crossed-out trial are two stacks of 7 over 8. At right, the question and a triangle of pairs.">
-    <svg viewBox="0 0 1300 1013" aria-hidden="true" fill="none" stroke="#006454" stroke-width="6">
+    <svg class="pair-marks" viewBox="0 0 1300 1013" aria-hidden="true" fill="none" stroke="#006454" stroke-width="6">
       <rect x="246" y="13" width="117" height="145" rx="18"/>
       <rect x="105" y="163" width="118" height="121" rx="18"/>
       <rect x="90" y="682" width="130" height="270" rx="18" stroke="#a63614"/>

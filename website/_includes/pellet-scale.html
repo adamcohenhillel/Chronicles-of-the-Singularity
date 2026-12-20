@@ -1,0 +1,40 @@
+<figure class="folio pellet-scale">
+  <input type="checkbox" id="doubling" checked>
+  <label for="doubling">Double the gap</label>
+  <input type="checkbox" id="steady" checked>
+  <label for="steady">Add one</label>
+  <a class="folio-frame" href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1180,2880,325,1085/full/!0/default.jpg">
+    <img src="{{ '/assets/images/leonardo/scale.jpg' | relative_url }}" width="325" height="1085" alt="A nearly vertical line of fine marks. Two annotations meet at f. The outer 4 falls just below d and the outer 16 between h and i.">
+    <svg viewBox="0 0 625 1085" aria-hidden="true" font-size="30" font-weight="600" text-anchor="middle">
+      {% comment %}Photograph begins at x=150. Each entry gives dot count from a, x and y on the photograph. Text goes halfway along each gap.{% endcomment %}
+      {% for rule in (1..2) %}
+        {% if rule == 1 %}
+          {% assign marks = "0,165,42 1,165,66 3,165,113 7,165,213 15,161,404 31,150,852" | split: " " %}
+          <g class="double-gaps" fill="#a33714" stroke="#a33714">
+        {% else %}
+          {% assign marks = "0,165,42 1,165,66 3,165,113 6,165,189 10,163,284 15,161,404 21,160,564 28,151,754 36,146,1010" | split: " " %}
+          <g class="unit-gaps" fill="#006454" stroke="#006454">
+        {% endif %}
+        {% for mark in marks %}
+          {% assign point = mark | split: "," %}
+          {% assign y = point[2] | plus: 0 %}
+          {% assign x = point[1] | plus: 150 %}
+          {% if rule == 1 %}
+            {% assign bar = 102 %}{% assign label = 55 %}{% assign stop = x | minus: 8 %}
+          {% else %}
+            {% assign bar = 523 %}{% assign label = 570 %}{% assign stop = x | plus: 8 %}
+          {% endif %}
+          <path d="M{{ bar }} {{ y }} H{{ stop }}" stroke-width="2.5" stroke-dasharray="6 5" />
+          <circle cx="{{ bar }}" cy="{{ y }}" r="5" />
+          {% unless forloop.first %}
+            <path d="M{{ bar }} {{ last_y }} V{{ y }}" stroke-width="3" />
+            <text x="{{ label }}" y="{{ y | plus: last_y | divided_by: 2 }}" dy=".34em" stroke="none">{{ point[0] | minus: last_count }}</text>
+          {% endunless %}
+          {% assign last_count = point[0] %}{% assign last_y = y %}
+        {% endfor %}
+        </g>
+      {% endfor %}
+    </svg>
+  </a>
+  <figcaption>Leonardo da Vinci, Biblioteca Ambrosiana, <a href="https://teche.museogalileo.it/leonardo/foglio/index.html?num=ATL.0795.1&amp;lang=it">Codex Atlanticus 398r</a>, via Museo Galileo. The photograph is reflected for reading. Both sets of handwritten numbers are on the left. I put my guides on opposite sides. The numbers in the margins count spaces between the dashed lines.</figcaption>
+</figure>
