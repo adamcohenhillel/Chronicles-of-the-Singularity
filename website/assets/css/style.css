@@ -512,7 +512,7 @@ pre code {
 
 .account-leaves {
   display: grid;
-  grid-template-columns: 3.6fr 1fr;
+  grid-template-columns: minmax(0, 3.6fr) minmax(0, 1fr);
   column-gap: 2%;
   align-items: center;
 }

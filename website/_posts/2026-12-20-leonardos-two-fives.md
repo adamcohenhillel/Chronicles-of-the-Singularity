@@ -122,10 +122,12 @@ A complication survives. [A faint mark below the triangle](https://teche.museoga
 
 ## How much was already known?
 
-Piumati printed the numbers more than a century ago. [Andrea Bernardoni](https://www.academia.edu/7367817/) discussed the possible combinations of elements. In [his 1975 commentary](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0366.1), Augusto Marinoni identified the opening six pairs. Then he wrote *“Gli sviluppi successivi non sono così chiari.”* The subsequent steps are less clear.
+Piumati printed the numbers more than a century ago. [Andrea Bernardoni, *Elementi, sostanze naturali, atomi* (2011), p. 93](https://www.academia.edu/7367817/), discussed the possible combinations of elements. In [his 1975 commentary](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0366.1), Augusto Marinoni identified the opening six pairs. Then he wrote *“Gli sviluppi successivi non sono così chiari.”* The subsequent steps are less clear.
+
+I can see why. The obvious way to count combinations already gives a perfect 21. To see where it breaks down you have to follow the individual entries past a cancellation, accept two identical pairs and then switch reading direction. Leonardo left no instructions for doing any of that.
 
 I used AI agents to separate three jobs. One reading started from the photograph. Another tested the arithmetic. Others looked for an earlier explanation. The fresh reading recovered the route to 123 but missed the detached addition until a second, directed inspection. That makes the two results different in strength.
 
-We read the [arithmetic chapter of Marinoni’s 1982 book](https://bibdig.museogalileo.it/tecanew/opera?bid=326955&seq=13), searched the rest and checked the illustrations. We found no account of this procedure. For his [1968 article, pp. 543–558](https://babel.hathitrust.org/cgi/pt?id=uc1.b3981231), we could check only indexed word counts. Those can miss entire diagrams. I cannot claim a first.
+We read the [arithmetic chapter of Marinoni’s *La matematica di Leonardo da Vinci* (1982), pp. 11–18](https://bibdig.museogalileo.it/tecanew/opera?bid=326955&seq=13), searched the rest and checked the illustrations. We found no account of this procedure. For [“L’aritmetica di Leonardo,” *Periodico di matematiche* 46 (1968), pp. 543–558](https://opac.museogalileo.it/imss/resource?uri=1058725), we could check only [the scan’s indexed word counts](https://babel.hathitrust.org/cgi/pt?id=uc1.b3981231). Those can miss entire diagrams. I cannot claim a first.
 
 What I can offer is a prediction you can test on the page. Keep both fives and you know where to look for a pair of fifteens, why the next number is 30, and how the column reaches 123. Lose one five and all three clues disappear.

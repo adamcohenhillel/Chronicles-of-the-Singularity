@@ -53,11 +53,10 @@ There’s a lovely trap at *f*. Both routes reach it, but one has taken five mov
 
 Keep the positions of the marks and forget which side they belong to. Start both sequences at *c*, position 3. Make both pass through *f*, position 15, because two labels end there. That leaves seven single stops to assign, at 6, 7, 10, 21, 28, 31 and 36.
 
-Give 6 to one sequence. Each of the other six stops can go to either sequence, so there are 64 ways to divide them. Keep only divisions in which the gaps on each route never get smaller. Exactly one survives. Here is the whole test in Python.
+Give 6 to one sequence. Each of the other six stops can go to either sequence, so there are 64 ways to divide them. Keep only divisions in which the gaps on each route never get smaller. Exactly one survives. Here is the whole test in Python 3.10 or later.
 
 ```python
-from itertools import product
-from itertools import pairwise
+from itertools import pairwise, product
 
 def gaps(stops):
     return [b - a for a, b in pairwise(sorted(stops))]
@@ -90,3 +89,5 @@ I’ve described the drawing as if Leonardo began with lengths and added them up
 That alternative has a reason behind it. On [the reverse of the leaf](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-v/), Leonardo discusses differences in speed over equal heights. Elsewhere, in [Paris manuscript M, 88r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0088-r/), he actually computes successive differences. The dots carry no unit that settles the issue.
 
 So I would stop short of calling this a measured law of fall. We can still do something quite specific with the page. Cover the last numeral, follow the longer jumps, and predict where the writer put his 16.
+
+I followed two questions out of this drawing. How could Leonardo [catch all the pellets at the same instant]({% post_url 2026-12-20-leonardos-missing-objection %})? And where else did he use the numbers 3, 7, 15 and 31? The second question led to [a curious page about mixtures]({% post_url 2026-12-20-leonardos-two-fives %}).
