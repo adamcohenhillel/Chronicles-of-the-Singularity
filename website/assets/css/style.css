@@ -520,3 +520,49 @@ pre code {
 .account-leaves figcaption {
   grid-column: 1 / -1;
 }
+
+.prose .folio-portrait {
+  max-width: 27rem;
+  margin-inline: auto;
+}
+
+.folio > label,
+.reading-test summary {
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.folio > input {
+  accent-color: var(--accent);
+}
+
+.folio-frame {
+  display: block;
+  position: relative;
+  margin-top: 0.4rem;
+}
+
+.folio-frame svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.folio input:not(:checked) ~ .folio-frame svg {
+  display: none;
+}
+
+.reading-test {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-radius: 6px;
+}
+
+.reading-test[open] summary {
+  margin-bottom: 0.8rem;
+}
