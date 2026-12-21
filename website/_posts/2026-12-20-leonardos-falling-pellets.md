@@ -1,59 +1,57 @@
 ---
-title: "One dot below the line"
+title: "Two progressions in Leonardo’s diagram of falling bodies"
 date: 2026-12-20 12:10:00 +0000
-summary: "How far apart should falling pellets be? On one line of 37 marks, a handwritten 4 sits just low enough to let us compare two answers."
+summary: "On folio 398r of the Codex Atlanticus, two sets of numerals divide the same line of 37 dots. Counting the spaces explains why the outer 4 and 16 fall between the lettered marks."
 tags: [Leonardo, mechanics]
 image: /assets/images/leonardo/four.jpg
 ---
 
-Imagine dropping a pellet every time a metronome clicks. A friend stands below you. Once the first pellet arrives, your friend catches one on every click. Somewhere between your fingers and your friend’s hands, the pellets are getting farther apart.
+*Qui nasce un dubbio*, Leonardo wrote on [folio 398r of the Codex Atlanticus](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/). “Here a doubt arises.”
 
-How can the spacing grow while the rhythm stays the same?
+He was studying the way a stream of water narrows as it falls. To consider what happens to successive portions of the stream, he imagined releasing small balls at equal intervals of time. One ball would arrive at the bottom on each beat, just as one left the top. Yet at any given instant, the balls lower down would be moving faster and would lie farther apart.
 
-Each pellet makes the same trip, one beat behind its predecessor. The lower one has been falling longer and is moving faster. Take a photograph halfway through the experiment and you’ll see the gaps widen as you look down the picture.
+The doubt concerned how those distances grew. Did each interval exceed the preceding one by a fixed amount, or did it bear a fixed ratio to it? Leonardo called the two progressions arithmetic and geometric.
 
-Leonardo was trying to reason about a stream of falling water. It gets thinner on the way down. He gave himself a version of the problem he could count, with a stream made of individual balls. On [Codex Atlanticus 398r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/) he opens one passage with *Qui nasce un dubbio*. “Here a doubt arises.”
+The alternatives have long been known from the text. On the same page a line of dots gives us a way to compare them. **The numerals in both columns give the lengths of successive intervals on a single scale.** Two of those intervals end where there is no letter. Their positions can be recovered by counting the spaces between dots.
 
-How do the gaps grow? Do they increase by a fixed amount, or by a fixed factor?
+## The third interval
 
-## The first place the answers differ
-
-Try two rules. Make the first gap one space. For the next gap, either add one or double it. Both rules give two. Now you’ve travelled three spaces and you still can’t tell which rule somebody is following.
-
-On the third move, adding one gives a gap of three. Doubling gives a gap of four. You land **six or seven spaces** from the start.
+The narrow diagram lies below a note about 333 miles. It has letters down one side and two columns of figures down the other. In the inner column the figures increase by one, from 1 through 8. In the outer column they double, 1, 2, 4, 8, 16.
 
 <figure class="folio-portrait">
   <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1220,2960,270,240/810,/!0/default.jpg"><img src="{{ '/assets/images/leonardo/four.jpg' | relative_url }}" width="810" height="720" loading="lazy" alt="Close view of the angled 3 beside the letter d, a small cross-shaped 4 farther left one level lower, and another 4 beside e."></a>
-  <figcaption>Detail from the <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1040,2770,530,1440/full/!0/default.jpg">line of dots</a>, Biblioteca Ambrosiana, via Museo Galileo. In the middle, find the 3 beside <em>d</em>. The small cross on the far left is a 4. Two tiny guide marks lead from it to the next dot down. The lower cross near the centre is another 4.</figcaption>
+  <figcaption>Detail of the <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1040,2770,530,1440/full/!0/default.jpg">line of dots</a> on 398r, Biblioteca Ambrosiana, via Museo Galileo. The 3 is level with <em>d</em>. Two small marks connect the cross-shaped 4 at the far left to the next dot below. The lower 4, nearer the centre, belongs to the inner column.</figcaption>
 </figure>
 
-That little difference in height is the reason for this article. On the manuscript, the outer 4 points one step **below** the inner 3. It falls exactly where the two answers first part company.
+Both progressions begin with intervals of one and two spaces. Together these bring the count to three, at the letter *c*. In the inner column the next interval is three spaces long, ending at *d*, six spaces from the top. In the outer column the next interval is four spaces long. It must end one space below *d*.
 
-## Count it on the photograph
+That is where the outer 4 points. The placement is easy to miss in Giovanni Piumati’s [printed transcription, p. 456](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_1&seq=476). Piumati set the 4 level with the 3 and omitted the line of dots. The [photographic plate in the same edition](https://teche.museogalileo.it/Codici/ATLH/z/ATL.0795.1.jpg) preserves the difference.
 
-I numbered the top mark zero and counted the spaces between marks. There are 37 positions and 36 spaces. The ink spacing varies, so a ruler in millimetres would give a different answer. Switch off either guide below to follow one set at a time.
+## Reading the full scale
+
+I counted 37 marks, giving 36 spaces. I have taken the top mark as zero. The spacing of the ink marks varies, but each space counts as one division.
 
 {% include pellet-scale.html %}
 
-| Reading | Length of each gap | Position at the end of each gap |
+| Column | Lengths of successive intervals | Positions counted from the top |
 | --- | --- | --- |
-| Add one | 1, 2, 3, 4, 5, 6, 7, 8 | 1, 3, 6, 10, **15**, 21, 28, 36 |
-| Double | 1, 2, 4, 8, 16 | 1, 3, **7**, **15**, **31** |
+| Inner, beside *b* to *i* | 1, 2, 3, 4, 5, 6, 7, 8 | 1, 3, 6, 10, **15**, 21, 28, 36 |
+| Outer | 1, 2, 4, 8, 16 | 1, 3, **7**, **15**, **31** |
 
-The two early outer labels are hard to place. The best check starts farther down, where the rules disagree.
+The first two outer numerals lie nearly halfway between marks. Their placement in the table depends partly on the pattern farther down. The rest can be checked without deciding where either one belongs.
 
-1. Start at the outer 4, one dot below *d*. Count eight spaces down to *f*. If you start at *d* instead, it takes nine.
-2. At *f*, two stretches finish together. One came five spaces from *e*. The other came eight from the outer 4. In both cases you are fifteen spaces from the top.
-3. Go sixteen more spaces. You land on an otherwise unlettered stroke, three below *h* and five above *i*. [In the original orientation](https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1230,3575,270,360/810,/0/default.jpg), you can read the 16 beside it.
+The inner 5 and the outer 8 both end at *f*. Counting back five spaces from *f* leads to *e*. Counting back eight leads to the mark just below *d*, where the outer 4 stands. From *d* itself the distance would be nine.
 
-There’s a lovely trap at *f*. Both routes reach it, but one has taken five moves and the other only four. Compare them after **five** moves and the endpoints are 15 and 31. One drawing lets you ask two different questions. How many moves to the same place? How far after the same number of moves?
+The last interval supplies a separate check. There are seven unlettered marks between *h* and *i*. The short stroke beside [the outer 16, shown here in the original orientation](https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1230,3575,270,360/810,/0/default.jpg), points to the third of them. That mark is exactly sixteen spaces from *f*.
+
+The two progressions therefore reach *f* after different numbers of intervals. The arithmetic sequence takes five, the geometric sequence four. Compare them after five intervals apiece, and one ends at position 15 while the other has reached 31. A reader of the manuscript could make either comparison on the same line.
 
 <details class="reading-test" markdown="1">
-<summary>Can we recover the two rules with the numbers covered?</summary>
+<summary>Checking the positions independently of the numeral values</summary>
 
-Keep the positions of the marks and forget which side they belong to. Start both sequences at *c*, position 3. Make both pass through *f*, position 15, because two labels end there. That leaves seven single stops to assign, at 6, 7, 10, 21, 28, 31 and 36.
+This modern calculation uses the positions of the annotations while setting aside their numerical values and the columns they belong to. It starts both sequences at *c* (position 3) and requires both to pass through *f* (position 15), where two annotations coincide.
 
-Give 6 to one sequence. Each of the other six stops can go to either sequence, so there are 64 ways to divide them. Keep only divisions in which the gaps on each route never get smaller. Exactly one survives. Here is the whole test in Python 3.10 or later.
+The seven remaining positions are 6, 7, 10, 21, 28, 31 and 36. Assigning 6 to the first sequence avoids counting the same division twice with the names exchanged. The other six positions can be divided in 64 ways. If the intervals in each sequence can stay the same or increase, only one division survives. The following code uses Python 3.10 or later.
 
 ```python
 from itertools import pairwise, product
@@ -72,22 +70,18 @@ for choices in product((0, 1), repeat=6):
 assert answers == [([3, 4, 5, 6, 7, 8], [4, 8, 16])]
 ```
 
-This is a modern check devised after seeing the page. It depends on treating *c* as a common starting point and choosing two routes with gaps that never shrink. Remove the common start at *c* and the split ceases to be unique.
+The result depends on the choice of *c* as a shared starting point. Without that requirement, several divisions satisfy the test. The count tests the consistency of the reading once the marked positions have been chosen.
 
 </details>
 
-## What a printed transcription loses
+## What the dots represented
 
-Giovanni Piumati printed the 4 level with the 3 in [his transcription, p. 456](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_1&seq=476). The dotted line disappeared in type. Yet [the accompanying photographic plate](https://teche.museogalileo.it/Codici/ATLH/z/ATL.0795.1.jpg) preserves the difference. A reader could own the evidence and miss it by consulting the text alone.
+[Augusto Marinoni’s commentary of 1977](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0795.1) treats the two progressions as alternatives. He took the inner numbers to mark successive beats and the dots to represent pellets passing a point. [Enzo Macagno, p. 130](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=183), and [e-Leo, block 9](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/) preserve the order of the annotations, including the 16 between *h* and *i*. The count adds a more precise observation. It explains which of the seven intervening marks carries the 16, and why.
 
-[Augusto Marinoni in 1977](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0795.1) already discussed the two progressions as alternatives. He read the inner numbers as beats and the dots as pellets passing a point. [Enzo Macagno, p. 130](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=183), and [e-Leo, block 9](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/) preserve the order of the labels. My contribution is the count that connects the outer 4 and 16 to the very same spaces used by the inner numbers.
+There is a reason to read the intervals as distances. In the passage headed *Difinizione*, Leonardo assigns the first stretch, *ab*, one unit of descent in one unit of time. On [407r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0407-r/) he describes the gaps between lead pellets released at equal intervals. [Carlo Pedretti identified 407 and 398](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0813.1) as parts of the same sheet. He favored a date around 1500, though he also considered one closer to 1508.
 
-## Did Leonardo add the gaps or measure them?
+There is a second reading. On [the reverse of 398](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-v/) Leonardo considers differences in speed over equal heights. In [Paris manuscript M, 88r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0088-r/) he calculates successive differences. The writer of the outer 4 could have begun with marks at positions 3 and 7 and recorded the difference between them. Beginning with a gap of four and counting down from 3 would leave the same trace.
 
-I’ve described the drawing as if Leonardo began with lengths and added them up. He could have gone the other way. Mark positions 3 and 7 first, subtract, and write 4 next to the second mark. The page would look exactly the same.
+No unit on the diagram decides between these readings. What the page preserves is a comparison precise enough to locate the first disagreement between the two rules to a single space. Whether the marks record distances, changes of speed or a count of pellets remains open.
 
-That alternative has a reason behind it. On [the reverse of the leaf](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-v/), Leonardo discusses differences in speed over equal heights. Elsewhere, in [Paris manuscript M, 88r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0088-r/), he actually computes successive differences. The dots carry no unit that settles the issue.
-
-So I would stop short of calling this a measured law of fall. We can still do something quite specific with the page. Cover the last numeral, follow the longer jumps, and predict where the writer put his 16.
-
-I followed two questions out of this drawing. How could Leonardo [catch all the pellets at the same instant]({% post_url 2026-12-20-leonardos-missing-objection %})? And where else did he use the numbers 3, 7, 15 and 31? The second question led to [a curious page about mixtures]({% post_url 2026-12-20-leonardos-two-fives %}).
+On [the other half of the sheet]({% post_url 2026-12-20-leonardos-missing-objection %}), Leonardo proposed a way to capture the pellets in flight. The sequence 3, 7, 15, 31 also occurs in a different context, in [his arithmetic of mixtures]({% post_url 2026-12-20-leonardos-two-fives %}).
