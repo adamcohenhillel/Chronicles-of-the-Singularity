@@ -1,3 +1,10 @@
+/* Newspaper masthead by Fredrick R. Brennan, https://github.com/ctrlcctrlv/chomsky */
+@font-face {
+  font-family: "Chomsky";
+  src: url("../fonts/chomsky/Chomsky.woff2") format("woff2");
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
 
@@ -98,12 +105,12 @@ a:hover {
 }
 
 .site-title {
-  font-family: var(--font-serif);
-  font-size: clamp(1.16rem, 2.25vw, 1.45rem);
-  font-weight: 600;
+  font-family: "Chomsky", var(--font-serif);
+  font-size: clamp(1.35rem, 7.8vw, 2.35rem);
+  line-height: 1.15;
+  text-wrap: balance;
   color: var(--text);
   text-decoration: none;
-  letter-spacing: -0.01em;
 }
 
 .site-title:hover {
@@ -429,13 +436,6 @@ a:hover {
     grid-area: 2 / 2;
     width: 18vw;
     max-width: 5.5rem;
-  }
-}
-
-@media (max-width: 360px) {
-  /* The footer also links to the feed. */
-  .site-nav a[href$="feed.xml"] {
-    display: none;
   }
 }
 
