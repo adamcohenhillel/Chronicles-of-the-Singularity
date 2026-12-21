@@ -7,7 +7,7 @@ layout: default
   {% assign kind = 'notes' %}
 {% else %}
   {% assign entries = site.posts %}
-  {% assign kind = 'articles' %}
+  {% assign kind = 'posts' %}
 {% endif %}
 
 {% assign subjects = 'History,Hardware' | split: ',' %}
@@ -17,32 +17,35 @@ layout: default
   {% endif %}
 {% endfor %}
 
-{% unless page.notebook %}
+{% if page.notebook %}
+  <header class="catalog-intro">
+    <h1>Research notebook</h1>
+    {{ content }}
+  </header>
+{% else %}
   <div class="home-intro">{{ content }}</div>
-{% endunless %}
+{% endif %}
 
 <div class="catalog" data-index="{{ '/search.json' | relative_url }}">
-  <div class="catalog-heading">
-    <h1>{% if page.notebook %}Research notebook{% else %}Articles{% endif %}</h1>
-    <div class="catalog-search" role="search" hidden>
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5.5 5.5"/></svg>
-      <input type="search" id="search" placeholder="Search {{ kind }}" aria-label="Search {{ kind }}" aria-controls="results" autocomplete="off">
-    </div>
-  </div>
-  {% if page.notebook %}<div class="catalog-intro">{{ content }}</div>{% endif %}
   <div class="catalog-body">
-    <div class="subjects" role="group" aria-label="Filter by subject" hidden>
-      <p class="section-label">Subjects</p>
-      <button type="button" data-subject="" aria-pressed="true">All {{ kind }} <span>{{ entries.size }}</span></button>
-      {% for subject in subjects %}
-        {% assign count = entries | where_exp: 'entry', 'entry.topics contains subject' | size %}
-        <button type="button" data-subject="{{ subject | escape }}" aria-pressed="false">{{ subject | escape }} <span>{{ count }}</span></button>
-      {% endfor %}
+    <div class="catalog-controls" hidden>
+      <div class="catalog-search" role="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5.5 5.5"/></svg>
+        <input type="search" id="search" placeholder="Search {{ kind }}" aria-label="Search {{ kind }}" aria-controls="results" autocomplete="off">
+      </div>
+      <div class="subjects" role="group" aria-label="Filter by subject">
+        <p class="section-label">Subjects</p>
+        <button type="button" data-subject="" aria-pressed="true">All {{ kind }} <span>{{ entries.size }}</span></button>
+        {% for subject in subjects %}
+          {% assign count = entries | where_exp: 'entry', 'entry.topics contains subject' | size %}
+          <button type="button" data-subject="{{ subject | escape }}" aria-pressed="false">{{ subject | escape }} <span>{{ count }}</span></button>
+        {% endfor %}
+      </div>
     </div>
     <div class="catalog-results">
       <p class="muted" role="status" aria-atomic="true" id="found"></p>
       <p class="muted" id="search-error" hidden>Full text is unavailable. Search still covers titles, summaries and tags.</p>
-      <ul class="post-list" id="results">
+      <ul class="post-list" id="results" aria-label="{{ kind | capitalize }}">
         {% for entry in entries %}
         <li class="post-item" data-topics="{{ entry.topics | join: '|' | escape }}" data-tags="{{ entry.tags | join: ' ' | escape }}">
           <a class="entry-link" href="{{ entry.url | relative_url }}">

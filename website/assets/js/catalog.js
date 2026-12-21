@@ -22,7 +22,7 @@
     text: normalize(item.textContent + ' ' + item.dataset.tags)
   }));
 
-  // Only request article bodies once the reader starts searching.
+  // Only request full text once the reader starts searching.
   async function loadText() {
     try {
       const response = await fetch(catalog.dataset.index);
@@ -83,7 +83,6 @@
     update();
     search.focus();
   });
-  catalog.querySelector('.subjects').hidden = false;
-  catalog.querySelector('.catalog-search').hidden = false;
+  catalog.querySelector('.catalog-controls').hidden = false;
   update();
 })();

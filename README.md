@@ -7,7 +7,7 @@ Source repository for [singularitychronicles.com](https://singularitychronicles.
 - `research/` — Direct ongoing research (notes, scripts, notebooks, data). Never triggers website deploys.
 - `website/` — Jekyll static site deployed to [singularitychronicles.com](https://singularitychronicles.com):
   - `website/_posts/` — Published blog posts (`YYYY-MM-DD-slug.md`)
-  - `website/notebook/` — Public notes on open questions, listed separately from articles
+  - `website/notebook/` — Public notes on open questions, listed separately from posts
   - `website/_drafts/` — Work-in-progress posts
   - `website/_layouts/`, `website/_includes/`, `website/assets/` — Minimal custom light-mode theme (RSS, SEO, syntax highlighting, optional KaTeX math)
   - `website/CNAME` — Custom domain (`singularitychronicles.com`)
@@ -61,11 +61,11 @@ Set `math: true` to load KaTeX math rendering (`$...$` and `$$...$$`) for that p
 
 ## Subjects and research notes
 
-The article and notebook indexes build their filters from each entry’s `topics`. Use a list, even for one subject such as `topics: [Hardware]`. History and Hardware stay visible when empty. A new subject appears automatically on the index that uses it. The optional `image` field supplies an article thumbnail.
+The post and notebook indexes build their filters from each entry’s `topics`. Use a list, even for one subject such as `topics: [Hardware]`. History and Hardware stay visible when empty. A new subject appears automatically on the index that uses it. The optional `image` field supplies a post thumbnail.
 
-To publish an open question, add a Markdown file under `website/notebook/` alongside the existing notes. Give it `layout: note`, a title, description, date, topics and a unique permalink such as `/notebook/test-bench/`. Include the evidence, what remains uncertain and the next test. Notes have their own pages and stay out of the article list and RSS feed.
+To publish an open question, add a Markdown file under `website/notebook/` alongside the existing notes. Give it `layout: note`, a title, description, date, topics and a unique permalink such as `/notebook/test-bench/`. Include the evidence, what remains uncertain and the next test. Notes have their own pages and stay out of the post list and RSS feed.
 
-Both indexes search titles, descriptions, tags, topics and full text. Search runs in the browser. The first search downloads `search.json`, which Jekyll generates from the public articles and notebook pages. Use `_drafts/` or a private location for unpublished material.
+Both indexes search titles, descriptions, tags, topics and full text. Search runs in the browser. The first search downloads `search.json`, which Jekyll generates from the public posts and notebook pages. Use `_drafts/` or a private location for unpublished material.
 
 ## Publishing to GitHub Pages (`singularitychronicles.com`)
 
