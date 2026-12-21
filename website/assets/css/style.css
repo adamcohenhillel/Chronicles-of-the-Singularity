@@ -428,6 +428,13 @@ a:hover {
   }
 }
 
+@media (max-width: 360px) {
+  /* The footer also links to the feed. */
+  .site-nav a[href$="feed.xml"] {
+    display: none;
+  }
+}
+
 /* Post & Page headers */
 .page-header,
 .post-header {
