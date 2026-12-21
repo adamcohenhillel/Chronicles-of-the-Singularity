@@ -21,8 +21,8 @@ layout: default
         </time>
         <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
       </div>
-      {% if post.summary %}
-      <p class="post-summary">{{ post.summary }}</p>
+      {% if post.description or post.summary %}
+      <p class="post-summary">{{ post.description | default: post.summary | escape }}</p>
       {% endif %}
     </li>
     {% endfor %}

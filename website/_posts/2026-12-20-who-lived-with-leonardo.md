@@ -1,7 +1,7 @@
 ---
-title: "Iacopo tedesco in Leonardo’s household, 1504"
+title: "The painter who may have lived with Leonardo in 1504"
 date: 2026-12-20 12:00:00 +0000
-summary: "Six payments in Leonardo’s notebook can be traced to a single boarder. Two Florentines bore versions of his name, a painter and a silk weaver."
+description: "As Leonardo prepared The Battle of Anghiari, a man he called “Jacopo the German” moved in. The search for a member of his household led to a painter from Ghirlandaio’s circle and a silk weaver with the same name."
 tags: [Leonardo, Florence]
 image: /assets/images/leonardo/arrival.jpg
 ---

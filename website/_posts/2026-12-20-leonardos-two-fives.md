@@ -1,7 +1,7 @@
 ---
-title: "Leonardo’s arithmetic of mixtures, c. 1508"
+title: "Reconstructing Leonardo’s lost algorithm"
 date: 2026-12-20 12:30:00 +0000
-summary: "A reconstruction of two tables in the Codex Atlanticus suggests that Leonardo used the sums from each row to form the next. It accounts for the figure 21 in his question and the 123 at the foot of his column."
+description: "Leonardo left two tables of numbers and no instructions for finishing them. One rule accounts for 47 pairs of numbers and leads to a calculation on another part of the page."
 tags: [Leonardo, mathematics]
 image: /assets/images/leonardo/fives.jpg
 ---

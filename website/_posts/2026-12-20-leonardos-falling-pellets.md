@@ -1,7 +1,7 @@
 ---
-title: "Two progressions in Leonardo’s diagram of falling bodies"
+title: "How Leonardo compared two theories of falling bodies"
 date: 2026-12-20 12:10:00 +0000
-summary: "On folio 398r of the Codex Atlanticus, two sets of numerals divide the same line of 37 dots. Counting the spaces explains why the outer 4 and 16 fall between the lettered marks."
+description: "The two predictions first differ by a single dot. Five intervals into the fall, one is more than twice the other. The manuscript preserves a comparison that disappeared in print."
 tags: [Leonardo, mechanics]
 image: /assets/images/leonardo/four.jpg
 ---

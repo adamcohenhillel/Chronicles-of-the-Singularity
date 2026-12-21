@@ -1,7 +1,7 @@
 ---
-title: "Leonardo’s pellet experiment in the 1643 treatise on water"
+title: "The missing warning in Leonardo’s experiment with falling bodies"
 date: 2026-12-20 12:20:00 +0000
-summary: "The 1643 compilation preserves Leonardo’s instructions for catching falling pellets but omits his objection to the apparatus. The 1826 printing also leaves out the moment at which the boards should close."
+description: "A historian and an engineer reached opposite verdicts on Leonardo’s plan to catch falling pellets. Both cited an edition that left out his own reason for doubting the test."
 tags: [Leonardo, experiments]
 image: /assets/images/leonardo/boards.jpg
 ---
