@@ -157,6 +157,16 @@ a:hover {
   max-width: 1100px;
 }
 
+.home-intro {
+  max-width: 45rem;
+  margin-bottom: 2.25rem;
+  font: 1.08rem/1.55 var(--font-serif);
+}
+
+.home-intro p {
+  margin: 0 0 0.8rem;
+}
+
 .catalog-body {
   display: grid;
   grid-template-columns: 11rem minmax(0, 1fr);
