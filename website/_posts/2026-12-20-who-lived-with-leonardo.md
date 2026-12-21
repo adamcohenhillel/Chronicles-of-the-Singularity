@@ -1,80 +1,75 @@
 ---
-title: "Who moved in with Leonardo on 3 August 1504?"
+title: "Iacopo tedesco in Leonardo’s household, 1504"
 date: 2026-12-20 12:00:00 +0000
-summary: "Leonardo wrote down his lodger’s name and the price of his keep. A painter fits the name. A silk weaver has a cashbook that ends the very day the lodger arrived."
+summary: "Six payments in Leonardo’s notebook can be traced to a single boarder. Two Florentines bore versions of his name, a painter and a silk weaver."
 tags: [Leonardo, Florence]
 image: /assets/images/leonardo/arrival.jpg
 ---
 
-At the end of the first line, Leonardo writes *Iacopo*. At the beginning of the next, he adds *tedesco*. Then he gets down to the business of what to charge him.
+On Saturday morning, 3 August 1504, a man Leonardo da Vinci called *Iacopo tedesco* came to live with him in Florence. They agreed that Leonardo would provide his board for one carlino a day.
+
+Leonardo’s [entry in the Codex Arundel](https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/) takes up four lines. It gives no occupation, no father’s name and no reason for the stay. The words mean “Jacopo the German.” I think the likeliest of the men we can name is Jacopo d’Alessandro del Tedesco, a painter from the circle of Domenico Ghirlandaio. The difficulty is that a silk weaver also used the name *Iacopo del Tedesco* in Florence that very summer.
 
 <figure>
   <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001dc/pct:12.8,11.6,35.4,14.0/1350,/0/default.jpg"><img src="{{ '/assets/images/leonardo/arrival.jpg' | relative_url }}" width="1350" height="404" alt="Four lines in brown ink. Iacopo ends the first line and tedesco starts the second."></a>
-  <figcaption>Leonardo da Vinci, British Library, <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001dc/full/1700,/0/default.jpg">Arundel MS 263, f. 271v</a>. This entry reads from left to right. The date is on the first line.</figcaption>
+  <figcaption>Leonardo da Vinci, British Library, <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001dc/full/1700,/0/default.jpg">Arundel MS 263, f. 271v</a>. Leonardo wrote this entry from left to right. The name ends the first line and <em>tedesco</em> begins the second.</figcaption>
 </figure>
 
-On Saturday morning, 3 August 1504, Jacopo the German came to live in Leonardo’s house. Leonardo agreed to provide for him at one carlino a day. That is the substance of the [Italian entry](https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/). It gives no father’s name, occupation or reason for the stay.
+## The account on two leaves
 
-I went looking for the man behind those two words. The best lead I found is a painter named **Jacopo d’Alessandro del Tedesco**. Then a Florentine silk weaver turned up with almost exactly the same name and an extraordinary date in his accounts.
+In his 1883 edition, Jean Paul Richter printed the agreement as §1463. He placed the six payments immediately below it in [§1527](https://archive.org/download/literaryworksofl02leonuoft/literaryworksofl02leonuoft.pdf#page=608). In a note he suggested that two of the entries might concern Jacopo.
 
-## The part we can solve
-
-Below the agreement are six receipts. One figure is so easy to misread that Jean Paul Richter’s [1883 edition, no. 1527](https://archive.org/download/literaryworksofl02leonuoft/literaryworksofl02leonuoft.pdf#page=608) prints **32** in the text and offers **3** with a question mark in the small print. Look at the amount before Tomaso’s name on 14 August.
+The evidence for joining all six survives beside the fold of the facing page. Leonardo added a column of five figures, then repeated the calculation with a sixth figure at the bottom. The amounts follow the order of the payments opposite. Even the one entry in gold converts to the right number in the right place.
 
 <figure class="account-leaves">
   <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001dc/pct:12,26,36.3,29/1100,/0/default.jpg"><img src="{{ '/assets/images/leonardo/receipts.jpg' | relative_url }}" width="1101" height="665" loading="lazy" alt="Six dated receipts. The third mentions Tomaso, the fourth Salaì."></a>
   <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001de/pct:50,18,11,32/475,/0/default.jpg"><img src="{{ '/assets/images/leonardo/totals.jpg' | relative_url }}" width="476" height="1035" loading="lazy" alt="Two sums ending in 49 and 53, with 53 multiplied by 7 below and a separate addition giving 47."></a>
-  <figcaption>Two details from the British Library, Arundel MS 263. The receipts are on <a href="https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/">271v</a>. The arithmetic is beside the fold on <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001de/full/1700,/0/default.jpg">272r</a>. Open either detail to enlarge it.</figcaption>
+  <figcaption>British Library, Arundel MS 263. The payments on <a href="https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/">271v</a>, left, and corresponding sums on <a href="https://bl.digirati.io/images/ark:/81055/vdc_100180886848.0x0001de/full/1700,/0/default.jpg">272r</a>, right. The addition giving 47 sits beside the two money columns.</figcaption>
 </figure>
 
-The next leaf gives us a way to decide. Its two columns start with the same five numbers. The second includes one more payment. I put the dates back beside the figures, using *grossoni*, the coin in which Leonardo adds up the account.
+The table gives the dates as Leonardo wrote them. The right column follows his reckoning in *grossoni*, each worth seven soldi.
 
-| Date | Entry | Grossoni |
+| Date in 1504 | Entry | Grossoni |
 | --- | --- | ---: |
 | 9 August | First payment | 15 |
-| 12 August | A gold florin “to me” | 20 |
-| 14 August | To Tomaso | **3** |
+| 12 August | One gold florin “to me” | 20 |
+| 14 August | To Tomaso | 3 |
 | 18 August | To Salaì | 5 |
 | 8 September | To the *fattore*, the steward | 6 |
 | 16 September | To Tomaso | 4 |
 
-The first five payments give **49**. All six give **53**. Substitute 32 and you get 78 and 82. Both totals fail. Leonardo then multiplies 53 by seven and gets 371 soldi. The [modern transcription](https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/) already reads 3. The pleasure here is that anyone can check why.
+The entry for 14 August has a correction. Richter printed 32 in the text and suggested 3 in a note. With 3, the first five amounts total 49 and all six total 53, exactly as Leonardo wrote. With 32, the totals would be 78 and 82. The [1928 edition](https://archive.org/details/pbc.gda.pl.503231_01_03_01_1928/page/n257/mode/1up) and [e-Leo](https://www.leonardodigitale.com/sfoglia/codice-arundel/0271-v/) both give 3.
 
-One date deserves a pencil mark. Leonardo writes Sunday the 16th. The [Florence baptism register for September](https://battesimi.duomo.firenze.it/data/battreg/7_BATTREG_M_1501-1511/7_BATTREG_M_1501-1511_0100.jpg) puts Sunday on the 15th. And the separate sum 31 + 16 gives 47 days, two more than the 45 from 3 August through 16 September. Counting the whole of August would explain the discrepancy. We don’t know when Jacopo left.
+Leonardo multiplied 53 by seven. The result, 371 soldi, appears again in the unit he and Jacopo had agreed upon. In the spelling of the 1928 edition, the line reads *“Carlini 37, S. 1 ha dato in giorni 47.”* He has paid 37 carlini and one soldo in 47 days.
 
-What we do have is a sequence of six payments to look for in somebody else’s books. I’d allow a day either way for the last one.
+Several words at the beginnings of the payment entries are damaged. The direction of payment is clearest in two surviving phrases, *a me* on 12 August and *ha dato* in the reckoning. Read together, they indicate that Jacopo paid Leonardo and members of his household. That distinction matters for the painter’s identification. A boarder might also work in the shop, but these entries record no wages.
 
-## The painter and the king’s fountain
+The dates are less consistent than the sums. Leonardo called 16 September a Sunday. The [Florentine baptism register](https://battesimi.duomo.firenze.it/data/battreg/7_BATTREG_M_1501-1511/7_BATTREG_M_1501-1511_0100.jpg) puts Sunday on the 15th. From 3 August through 16 September there are 45 days, counting both dates. The 47 alongside the account comes from 31 plus 16, as if Leonardo had included the first two days of August. Jacopo’s departure date remains unknown.
 
-The painter’s father, Alexander Formoser, arranged commissions in Florence for King Matthias Corvinus of Hungary. In 1488 a supplier appointed an agent to collect money owed by Formoser for marble for a fountain by Verrocchio, Leonardo’s old master.
+## The painter’s name
 
-That is how the family came to occupy so much of [Louis Waldman’s 2011 study, *Commissioning Art in Florence for Matthias Corvinus*](https://www.academia.edu/34034747/). Art historians already knew Jacopo through Vasari’s account of Ghirlandaio’s workshop. Some had even proposed that he painted the pictures grouped under the name *Master of the Borghese Tondo*. Waldman traced the family relationship. He left the attribution open.
+The painter appears in a Florentine register for 1503 as *Jacopo d’Alessandro del Tedescho*. [Louis Waldman published the entry](https://www.academia.edu/34034747/) in 2011, on page 465, note 86, of *Commissioning Art in Florence for Matthias Corvinus*. [Vasari’s life of Ghirlandaio](https://it.wikisource.org/wiki/Pagina:Vasari_-_Le_vite_de%E2%80%99_piu_eccellenti_pittori,_scultori,_et_architettori,_1-2,_1568.djvu/554) lists *Iacopo del Tedesco* among a group of painters he calls Florentines.
 
-One document in Waldman’s appendix matters especially here. On 16 September 1490 Maximilian, King of the Romans, described Alexander **and his son Raffaello** as German painters in Florence (document 6, pp. 496–97). Raffaello had been baptized in Florence. The family’s German designation could travel down a generation. The letter names Jacopo’s brother, so applying it to Jacopo is still an inference.
+The two descriptions could readily coexist. Jacopo’s father, Alexander Formoser, arranged commissions in Florence for Matthias Corvinus, king of Hungary. In 1488 a supplier sought payment from Formoser for marble for a fountain by Verrocchio, Leonardo’s former master. Waldman followed those commissions back to the family of a painter already familiar to readers of Vasari.
 
-How close can we get to Leonardo’s wording? In the painters’ register for 1503, Waldman found *Jacopo d’Alessandro del Tedescho* (p. 465, note 86). [Vasari, writing in 1568](https://it.wikisource.org/wiki/Pagina:Vasari_-_Le_vite_de%E2%80%99_piu_eccellenti_pittori,_scultori,_et_architettori,_1-2,_1568.djvu/554), used the shorter form *Iacopo del Tedesco*. The word *del* means “of the” and can point to a German father. Without it, Leonardo’s words read naturally as “Jacopo the German.”
+A letter of 16 September 1490 gives some idea of how the family was known. Maximilian, king of the Romans, called Alexander and his son Raffaello *pictores alemanos*, German painters (Waldman, document 6, pp. 496–97). Raffaello had been baptized in Florence. The description extended to at least one of Alexander’s sons. The letter never mentions Jacopo.
 
-Now move forward to January 1504.
+There is also evidence of a professional connection, at one remove. On 7 January 1504 a notary recorded 28 men at a meeting of the painters’ Company of Saint Luke. [Geronimus and Waldman published the roll in *Children of Mercury*, document V, pp. 134–35](https://www.academia.edu/13026925/). Jacopo and Raffaello appear at numbers 18 and 19. Filippino Lippi is eighth. On 25 January, artists met to consider where to place Michelangelo’s *David*. In [the minutes transcribed by Lorenzo Fabbri and Giuseppe Giari, ff. 71r–73r](https://www.academia.edu/40277623/), Leonardo gave the eleventh opinion and Filippino the thirteenth.
 
-- On 7 January a notary listed 28 men at a meeting of the painters’ Company of Saint Luke. Jacopo and Raffaello, sons of Alessandro di Giovanni, appear consecutively at 18 and 19. Filippino Lippi is eighth. See [Geronimus and Waldman, *Children of Mercury*, document V, pp. 134–35](https://www.academia.edu/13026925/).
-- On 25 January artists considered where to put Michelangelo’s *David*. In [the minutes transcribed by Lorenzo Fabbri and Giuseppe Giari, ff. 71r–73r](https://www.academia.edu/40277623/), Leonardo gives the eleventh opinion. Filippino gives the thirteenth.
+The lists put Jacopo and Leonardo within the same circle. They tell us little about whom Leonardo took into his house. Jacopo di Domenico di Papi, fourth on the Saint Luke roll, shares exactly the same connection through Filippino. I know of no record calling him *tedesco*.
 
-There was a short route from Jacopo to Leonardo. We still need evidence that either man took it. As a check, another Jacopo on the painters’ roll, Jacopo di Domenico di Papi, shares the same acquaintances. He has no known claim to the name *tedesco*. Counting mutual acquaintances alone would make him look just as good.
+## A second Iacopo del Tedesco
 
-## The silk weaver’s case
+Among the records of the Innocenti in Florence is a partnership book that opens on [1 September 1504](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26517&amp;CurRecType=doc&amp;PrpSecId=8), between the payments to Salaì and the steward. The archive transcribes one partner’s name as *Iacopo Del Tedesco*. He was a silk weaver. In the [San Giovanni tax index, N/455, p. 81](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n455_SGiovanni.pdf#page=81), Tedesco is his father’s given name.
 
-In the [Florentine tax index for San Giovanni, N/455, p. 81](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n455_SGiovanni.pdf#page=81), another Iacopo weaves cloth for a living. His father’s given name was **Tedesco**. The Innocenti archive’s transcription of a new partnership book calls him *Iacopo Del Tedesco* on [1 September 1504](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26517&amp;CurRecType=doc&amp;PrpSecId=8), right in the middle of the payments to Leonardo’s household.
+The catalogue gives **3 August 1504** as the last date of the weaver’s [earlier partnership cashbook](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26515&amp;CurRecType=doc&amp;PrpSecId=8). That is the day Leonardo’s boarder arrived. The weaver had already begun keeping [a cashbook of his own in May](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26516&amp;CurRecType=doc&amp;PrpSecId=8). The overlap gives us reason to treat 3 August as a date in the history of the partnership. We have no entry recording a move.
 
-Then there is [partnership cashbook 13117](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26515&amp;CurRecType=doc&amp;PrpSecId=8). Its last date is **3 August 1504**, the day Jacopo moved in.
+The weaver remains a serious candidate. His use of the name falls within the weeks in question, and the agreement required only that Jacopo pay for his keep. What favors the painter is the evidence that his family could be described as German, together with his place in the Florentine art world. Neither man is securely documented under Leonardo’s exact wording. A visitor from the German-speaking lands is also possible.
 
-For a moment that looks like a change of circumstances. But the weaver had already opened [a separate cashbook in May](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26516&amp;CurRecType=doc&amp;PrpSecId=8). The old book’s closing date tells us when the entries stop. It says nothing about moving house. And an established businessman could perfectly well have paid for board.
+## What would identify the boarder
 
-I still favor the painter because his family and his circle explain how Leonardo might have known him as *Jacopo the German*. Both candidates require us to explain the missing *del*. A third possibility remains open. A German visitor called Jakob could have left almost no trace in Florentine records.
+[Alessandro Vezzosi, writing in 1996, p. 171](https://archive.org/details/leonardo-da-vinci.-arte-e-scienza-delluniverso-by-alessandro-vezzosi-z-lib.org/page/n172/mode/1up), referred to *Jacopo del Tedesco nel 1504* among Leonardo’s associates. He may already have had the painter in mind. He supplied *del*, the word common to both Florentine names, without giving a father or a trade.
 
-## Who has made the connection before?
+Two records could help resolve the question. The painter’s account is at 84s in the [Company of Saint Luke’s *Libro rosso A*](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n34_Arti_Accademia_disegno_Camera_commercio.pdf#page=108), Florence State Archive, Accademia del Disegno 2. The facing page may name someone who paid his dues. The weaver’s [*Quaderno di ricordi*, Innocenti 13143](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26540&amp;CurRecType=doc&amp;PrpSecId=8), also covers the summer of 1504. I have seen the catalogue descriptions of these records. The relevant pages remain unchecked.
 
-In [1996, p. 171](https://archive.org/details/leonardo-da-vinci.-arte-e-scienza-delluniverso-by-alessandro-vezzosi-z-lib.org/page/n172/mode/1up), Alessandro Vezzosi used the words *Jacopo del Tedesco nel 1504* in a discussion of Leonardo’s associates. He supplied the little word *del*. He gave neither the father’s name nor a reason for the expansion. He may already have had the painter in mind.
-
-I would start the next search in two places. The painters’ ledger survives at the Florence State Archive as [Accademia del Disegno 2, *Libro rosso A*](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/n34_Arti_Accademia_disegno_Camera_commercio.pdf#page=108). Does the page facing account 84s name anyone who paid Jacopo’s dues? And does the weaver’s [*Quaderno di ricordi*, Innocenti 13143](https://www.archivio.istitutodeglinnocenti.it/ardes-web_innocenti/cgi-bin/pagina.pl?CurRecId=26540&amp;CurRecType=doc&amp;PrpSecId=8) say where he stayed? I have the catalogue descriptions. I haven’t seen those pages.
-
-A matching run of payments, especially the sums to Tomaso and Salaì, could tell us who lived with Leonardo. To put Jacopo to work on the *Battle of Anghiari*, I’d want a different kind of entry. So far, all the money in this account goes from Jacopo to the household.
+On 14 August Tomaso received three grossoni. Four days later Salaì received five. The same names, sums and dates in another man’s accounts would carry considerably more weight than a shared name alone. Even then, a role in painting the *Battle of Anghiari* would require evidence of its own.
