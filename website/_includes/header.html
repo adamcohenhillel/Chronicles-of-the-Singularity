@@ -4,7 +4,6 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.layout == 'post' %} aria-current="page"{% endif %}>Posts</a>
       <a href="{{ '/notebook/' | relative_url }}"{% if page.notebook or page.layout == 'note' %} aria-current="page"{% endif %}>Research notebook</a>
-      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </nav>
   </div>
