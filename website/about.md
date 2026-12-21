@@ -4,11 +4,10 @@ title: About
 permalink: /about/
 ---
 
-**Chronicles of the Singularity** is a living notebook for documenting my ongoing exploration of AI capabilities, systems, and the transition toward the singularity.
+I’m Adam Cohen Hillel. I use this site to explore what I can investigate with AI, from reading Renaissance manuscripts to building and testing things.
 
-This repository serves two purposes:
+[Articles]({{ '/' | relative_url }}) tell the story of an investigation. I include the sources, the tests I ran and the strongest objections I found.
 
-1. **The blog** ([singularitychronicles.com](https://singularitychronicles.com)) — distilled essays, observations, and experiment summaries.
-2. **Direct research** ([`research/`]({{ site.research_url }})) — raw working notes, scripts, benchmarks, and artifacts stored directly in the repository without being published to the static site.
+The [research notebook]({{ '/notebook/' | relative_url }}) is for questions that are still open. A note can stay there even if the evidence never adds up to an article.
 
-You can follow new posts via the [RSS feed]({{ '/feed.xml' | relative_url }}) or browse the source and research on [GitHub](https://github.com/{{ site.repository }}).
+You can [follow the articles by RSS]({{ '/feed.xml' | relative_url }}) or browse the [public research files]({{ site.research_url }}) and [website source](https://github.com/{{ site.repository }}) on GitHub.

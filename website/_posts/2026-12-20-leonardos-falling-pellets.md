@@ -2,6 +2,7 @@
 title: "How Leonardo compared two theories of falling bodies"
 date: 2026-12-20 12:10:00 +0000
 description: "The two predictions first differ by a single dot. Five intervals into the fall, one is more than twice the other. The manuscript preserves a comparison that disappeared in print."
+topics: [History, Physics]
 tags: [Leonardo, mechanics]
 image: /assets/images/leonardo/four.jpg
 ---

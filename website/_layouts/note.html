@@ -1,0 +1,17 @@
+---
+layout: default
+---
+
+<article>
+  <header class="post-header">
+    <p class="section-label"><a href="{{ '/notebook/' | relative_url }}">Research notebook</a> &middot; Open question</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="post-subtitle">{{ page.description | escape }}</p>
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true">&middot;</span> {{ page.topics | join: " · " | escape }}
+    </div>
+  </header>
+  <div class="prose">{{ content }}</div>
+  <p><a href="{{ '/notebook/' | relative_url }}">← All research notes</a></p>
+</article>

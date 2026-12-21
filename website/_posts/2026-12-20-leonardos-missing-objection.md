@@ -2,6 +2,7 @@
 title: "The missing warning in Leonardo’s experiment with falling bodies"
 date: 2026-12-20 12:20:00 +0000
 description: "A historian and an engineer reached opposite verdicts on Leonardo’s plan to catch falling pellets. Both cited an edition that left out his own reason for doubting the test."
+topics: [History, Physics]
 tags: [Leonardo, experiments]
 image: /assets/images/leonardo/boards.jpg
 ---

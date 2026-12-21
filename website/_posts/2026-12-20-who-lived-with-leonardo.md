@@ -2,8 +2,9 @@
 title: "Leonardo’s “Jacopo the German” and the case for a Florentine painter"
 date: 2026-12-20 12:00:00 +0000
 description: "Six payments and a roll of Florentine painters point to Jacopo d’Alessandro del Tedesco as the man who moved in with Leonardo while he prepared The Battle of Anghiari in 1504."
+topics: [History]
 tags: [Leonardo, Florence]
-image: /assets/images/leonardo/arrival.jpg
+image: /assets/images/leonardo/battle.jpg
 ---
 
 On Saturday morning, 3 August 1504, a man Leonardo da Vinci called *Iacopo tedesco* came to live with him in Florence. They agreed that Leonardo would provide his board for one carlino a day.

@@ -2,6 +2,7 @@
 title: "Reconstructing Leonardo’s lost algorithm"
 date: 2026-12-20 12:30:00 +0000
 description: "Leonardo left two tables of numbers and no instructions for finishing them. One rule accounts for 47 pairs of numbers and leads to a calculation on another part of the page."
+topics: [History, Mathematics]
 tags: [Leonardo, mathematics]
 image: /assets/images/leonardo/fives.jpg
 ---
