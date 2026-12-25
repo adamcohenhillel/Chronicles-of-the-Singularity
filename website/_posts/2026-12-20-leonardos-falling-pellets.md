@@ -4,7 +4,12 @@ date: 2026-12-20 12:10:00 +0000
 description: "A century before Galileo, Leonardo da Vinci plotted two competing laws of gravity on a single line of 37 tiny dots. The predictions first differ by one dot; two steps later, one has more than doubled the other. Print editions flattened the diagram and hid the proof."
 topics: [History, Physics]
 tags: [Leonardo, mechanics]
-image: /assets/images/leonardo/four.jpg
+thumbnail: /assets/images/leonardo/four.jpg
+image:
+  path: /assets/images/leonardo/og-falling-pellets.jpg
+  width: 1200
+  height: 630
+  alt: "How Leonardo compared two theories of falling bodies: Codex Atlanticus f. 398r 37-dot scale showing the one-dot divergence."
 ---
 
 Turn on a kitchen tap and watch a thin stream of water fall into the sink. By the time the water hits the basin, the stream is visibly narrower than it was at the spout, even though the exact same volume of water passes both ends every second.

@@ -4,7 +4,12 @@ date: 2026-12-20 12:30:00 +0000
 description: "Around 1508, Leonardo da Vinci filled a notebook sheet with 47 stacked pairs of numbers and no instructions for generating them. Reconstructing one recursive rule explains every line, resolves a disputed digit, and predicts a detached sum of 255 on another part of the page."
 topics: [History, Mathematics]
 tags: [Leonardo, mathematics]
-image: /assets/images/leonardo/fives.jpg
+thumbnail: /assets/images/leonardo/fives.jpg
+image:
+  path: /assets/images/leonardo/og-two-fives.jpg
+  width: 1200
+  height: 630
+  alt: "Reconstructing Leonardo’s lost algorithm: Codex Atlanticus f. 183v arithmetic tables with stacked pairs."
 ---
 
 Most people know Leonardo da Vinci for paintings and flying machines. Far fewer realize that his notebooks also capture him wrestling with pure combinatorics: how many new combinations you can build by repeatedly mixing items in pairs.

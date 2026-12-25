@@ -4,7 +4,12 @@ date: 2026-12-20 12:20:00 +0000
 description: "A historian called Leonardo’s pellet-catching device a whim; an engineer called it genius. Both relied on an edited book that stopped three lines before Leonardo’s own verdict: “The tube is no good.”"
 topics: [History, Physics]
 tags: [Leonardo, experiments]
-image: /assets/images/leonardo/boards.jpg
+thumbnail: /assets/images/leonardo/boards.jpg
+image:
+  path: /assets/images/leonardo/og-missing-objection.jpg
+  width: 1200
+  height: 630
+  alt: "The missing warning in Leonardo’s experiment with falling bodies: Codex Atlanticus f. 407v hinged boards and omitted warning."
 ---
 
 How do you freeze a falling stream of objects in midair without a camera? Around 1500, Leonardo da Vinci designed a mechanical snapshot. Let tiny lead pellets fall from a vertical tube between two upright wooden boards hinged like the covers of a book, with soft wet earth spread across one board. At the exact instant the first pellet passes halfway down, release a counterweight to snap the boards shut, then open them back up and measure the row of dents pressed into the clay.
