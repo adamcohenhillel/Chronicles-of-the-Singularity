@@ -773,9 +773,28 @@ pre code {
 }
 
 .folio input:not(:checked) ~ .folio-frame svg.pair-marks,
+.folio input:not(:checked) ~ .folio-frame svg.callout-marks,
 #doubling:not(:checked) ~ .folio-frame .double-gaps,
 #steady:not(:checked) ~ .folio-frame .unit-gaps {
   display: none;
+}
+
+.callout-marks text {
+  font-family: var(--font-sans);
+}
+
+.step-takeaway {
+  margin: 1.35rem 0 1.85rem;
+  padding: 0.72rem 1rem;
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.step-takeaway strong {
+  color: var(--text);
 }
 
 .reading-test {

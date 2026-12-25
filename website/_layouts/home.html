@@ -59,8 +59,9 @@ layout: default
               <p>{{ entry.description | default: entry.summary | escape }}</p>
               {% endif %}
             </div>
-            {% if entry.image %}
-              <img src="{{ entry.image | relative_url }}" width="170" height="144" alt="" {% unless forloop.first %}loading="lazy"{% endunless %}>
+            {% assign thumb = entry.thumbnail | default: entry.image.path | default: entry.image %}
+            {% if thumb %}
+              <img src="{{ thumb | relative_url }}" width="170" height="144" alt="" {% unless forloop.first %}loading="lazy"{% endunless %}>
             {% endif %}
           </a>
         </li>

@@ -7,7 +7,7 @@ permalink: /notebook/page-104/
 topics: [History]
 ---
 
-On the right edge of [Codex Atlanticus 434r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0434-r/) a second piece of writing clings to the sheet. The edge is ragged. Because Leonardo wrote from right to left, the pieces of words that survive here are the ends of his lines. The [early Hoepli photograph](https://teche.museogalileo.it/iiif/2/Codici__ATLH__z__ATL.0867.1.jpg/full/1388,/0/default.jpg) already shows the loss.
+On the right edge of [Codex Atlanticus 434r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0434-r/) a second piece of writing clings to the sheet. The edge is ragged. Because Leonardo wrote from right to left, the pieces of words that survive here are the ends of his lines. The [early Hoepli photograph]({{ '/assets/images/leonardo/sources/atlanticus-434r-hoepli.jpg' | relative_url }}) already shows the loss.
 
 The old number on the surviving leaf is 103. Scholars refer to the missing companion as [104], an inferred number in an earlier sequence. Searching the modern codex for page 104 takes you somewhere else.
 

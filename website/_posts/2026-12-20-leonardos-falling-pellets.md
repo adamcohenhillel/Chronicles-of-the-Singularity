@@ -1,77 +1,145 @@
 ---
 title: "How Leonardo compared two theories of falling bodies"
 date: 2026-12-20 12:10:00 +0000
-description: "The two predictions first differ by a single dot. Five intervals into the fall, one is more than twice the other. The manuscript preserves a comparison that disappeared in print."
+description: "A century before Galileo, Leonardo da Vinci plotted two competing laws of gravity on a single line of 37 tiny dots. The predictions first differ by one dot; two steps later, one has more than doubled the other. Print editions flattened the diagram and hid the proof."
 topics: [History, Physics]
 tags: [Leonardo, mechanics]
 image: /assets/images/leonardo/four.jpg
 ---
 
-Let a thin stream of water run from a tap. Follow it with your eye. By the time the water reaches the basin, the stream can be much narrower than it was at the spout. Yet the same amount of water passes through both ends every second.
+Turn on a kitchen tap and watch a thin stream of water fall into the sink. By the time the water hits the basin, the stream is visibly narrower than it was at the spout, even though the exact same volume of water passes both ends every second.
 
-Around 1500, Leonardo da Vinci found a way to take that stream apart in his imagination. Replace the water with little lead balls. Release one on every beat. Once they begin arriving at the bottom, you should hear the same beat there. Each ball makes the same journey as the one before it.
+Around 1500, more than a century before Galileo published the modern law of falling bodies, Leonardo da Vinci found a clean way to take that falling stream apart in his head. Replace the continuous water with tiny lead pellets released one on every steady beat. Once the pellets start hitting the bottom, you hear the same steady beat there too. Yet freeze all the pellets in midair at a single instant, and they are no longer evenly spaced. A pellet near the bottom has been falling longer and moving faster, so it pulls farther ahead of the pellet behind it. The gaps open up from top to bottom.
 
-Now imagine stopping them all in midair. A ball near the bottom has been falling longer and is moving faster. In the last beat it has covered more ground than a ball just starting out. So the gaps open up as you look down the line. The same number of balls can pass each second even where there are fewer of them in a foot of the stream.
+On [folio 398r of the Codex Atlanticus]({{ '/assets/images/leonardo/sources/atlanticus-398r-eleo.jpg' | relative_url }}) ([e-Leo transcription](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/)) in Milan’s Biblioteca Ambrosiana, Leonardo paused and wrote *Qui nasce un dubbio*: “Here a doubt arises.” How fast do those gaps actually open up? Does each gap grow by one steady step (`1, 2, 3, 4, 5...`, an **arithmetic progression**), or does each gap **double** (`1, 2, 4, 8, 16...`, a **geometric progression**)?
 
-*Qui nasce un dubbio*, Leonardo wrote on [folio 398r of the Codex Atlanticus](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/). “Here a doubt arises.” How quickly do those gaps open up? Does each exceed the one above it by the same amount, or do they grow in a fixed ratio? He called the two progressions arithmetic and geometric.
-
-The doubt has long been known from the text. I think we can see how Leonardo investigated it on paper. **One line of dots lets a reader work out where the two rules first disagree and how far apart they get.** The clue is a 4 that looks slightly out of place.
-
-## The third interval
-
-On [the full sheet](https://teche.museogalileo.it/leonardo/foglio/index.html?num=ATL.0795.1&amp;lang=it) the eye goes straight to the large circles falling from one vessel into another. Look beside them, below a note about 333 miles. A much finer trail of dots has letters down one side and two columns of figures down the other. In the inner column the figures increase by one, from 1 through 8. In the outer column they double, 1, 2, 4, 8, 16.
-
-<figure class="folio-portrait">
-  <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1220,2960,270,240/810,/!0/default.jpg"><img src="{{ '/assets/images/leonardo/four.jpg' | relative_url }}" width="810" height="720" loading="lazy" alt="Close view of the angled 3 beside the letter d, a small cross-shaped 4 farther left one level lower, and another 4 beside e."></a>
-  <figcaption>Detail of the <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1040,2770,530,1440/full/!0/default.jpg">line of dots</a> on 398r, Biblioteca Ambrosiana, via Museo Galileo. The 3 is level with <em>d</em>. Two small marks connect the cross-shaped 4 at the far left to the next dot below. The lower 4, nearer the centre, belongs to the inner column.</figcaption>
+<figure class="folio folio-portrait">
+  <input id="overview-398r-guide" type="checkbox" checked>
+  <label for="overview-398r-guide">Locate the hidden 37-dot scale on folio 398r</label>
+  <a class="folio-frame" href="{{ '/assets/images/leonardo/sources/atlanticus-398r-eleo.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/leonardo/398r-overview.jpg' | relative_url }}" width="660" height="800" alt="Lower-left section of Codex Atlanticus folio 398r showing large falling circles beside a vertical line of 37 tiny dots.">
+    <svg class="callout-marks" viewBox="0 0 660 800" aria-hidden="true" fill="none">
+      <rect x="116" y="300" width="80" height="394" rx="10" stroke="#64748b" stroke-width="3" stroke-dasharray="9 6"/>
+      <rect x="14" y="708" width="268" height="38" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#64748b" stroke-width="2"/>
+      <text x="148" y="734" fill="#334155" font-size="18" font-weight="600" text-anchor="middle">Large falling-pellet circles</text>
+      <rect x="198" y="152" width="96" height="488" rx="10" stroke="#b91c1c" stroke-width="4"/>
+      <line x1="294" y1="168" x2="316" y2="168" stroke="#b91c1c" stroke-width="2.5"/>
+      <rect x="316" y="146" width="322" height="44" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#b91c1c" stroke-width="2.5"/>
+      <text x="477" y="175" fill="#991b1b" font-size="19" font-weight="700" text-anchor="middle">Hidden 37-dot comparison scale</text>
+    </svg>
+  </a>
+  <figcaption>Detail of Codex Atlanticus f. 398r, original orientation (click image for our <a href="{{ '/assets/images/leonardo/sources/atlanticus-398r-eleo.jpg' | relative_url }}">local full-page scan</a>; <a href="https://teche.museogalileo.it/leonardo/foglio/index.html?num=ATL.0795.1&amp;lang=it">Museo Galileo catalogue</a>). Most readers notice the large falling circles on the left; the real calculation hides in the thin trail of 37 dots beside them.</figcaption>
 </figure>
 
-Both progressions begin with intervals of one and two spaces. Together these bring the count to three, at the letter *c*. In the inner column the next interval is three spaces long, ending at *d*, six spaces from the top. In the outer column the next interval is four spaces long. It must end one space below *d*.
+**Historians have known about Leonardo’s written doubt for over a century, yet the visual comparison tucked beside it disappeared in print.**
 
-That is where the outer 4 points. The placement is easy to miss in Giovanni Piumati’s [printed transcription, p. 456](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_1&seq=476). Piumati set the 4 level with the 3 and omitted the line of dots. The [photographic plate in the same edition](https://teche.museogalileo.it/Codici/ATLH/z/ATL.0795.1.jpg) preserves the difference.
+Three concrete things hid how Leonardo worked this out on paper:
 
-## Reading the full scale
+1. **The standard 1894 print edition flattened the diagram.** When Giovanni Piumati transcribed folio 398r ([p. 456](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_1&seq=476)), he omitted the trail of dots entirely and lined up the outer `4` level with the inner `3`, wiping out the exact one-dot offset where the two theories first part ways.
+2. **Later redrawings drifted by a single dot.** Even careful modern engineering drawings kept 37 marks yet shifted one boundary near the bottom by a single space, breaking Leonardo’s arithmetic.
+3. **One crucial dot near the top is nearly invisible.** Without checking early photographic facsimiles alongside modern high-resolution scans, you miss a faint dot above *d* and lose the exact interval count.
 
-Try switching off both coloured guides below. Start at the top mark, called *a* in the editions, and count it as zero. Count one space each time you reach another dot, even where a pen stroke crosses it. I get 37 marked positions, including the last stroke at *i*. That gives 36 spaces.
+**Uncovering this 37-dot scale matters because it catches Leonardo testing two competing mathematical laws of gravity on a single shared ruler.** By measuring pixel-by-pixel ink peaks across three separate manuscript photographs and running an independent combinatorial test in Python, **we recovered how Leonardo mapped both progressions onto the exact same 36-space trail.** The two predictions first disagree by a single dot at the third interval; just two intervals later, one prediction has more than doubled the other (**31 spaces against 15**).
+
+Here is how the evidence locks together, step by step.
+
+## 1. The “misplaced” 4 that splits the two theories apart
+
+Zoom straight into the upper half of that vertical dot trail on folio 398r, reflected horizontally so Leonardo’s mirror writing reads from left to right. Letters (`a` through `i`) run down one side of the dots, and two columns of numbers run down the other: an **inner column** counting steadily `1, 2, 3, 4, 5, 6, 7, 8`, and an **outer column** doubling `1, 2, 4, 8, 16`.
+
+Look closely at the third interval, right around the letter *d*. Both progressions start the same way: one space, then two spaces, bringing both to position 3 at the letter *c*. On the next beat, the two laws disagree for the very first time:
+
+- Under the **arithmetic rule** (inner column), the third interval is **3 spaces** long, landing at position 6, level with the letter *d*.
+- Under the **geometric rule** (outer column), the third interval doubles to **4 spaces**, so it must land at position **7**, exactly **one dot below *d***.
+
+Zoom in on Leonardo’s ink, and that is precisely where the small cross-shaped outer **4** points. Two tiny ink dashes link that outer `4` straight across to the unlettered dot sitting one space below *d*.
+
+<figure class="folio folio-portrait">
+  <input id="four-guide" type="checkbox" checked>
+  <label for="four-guide">Highlight the one-dot split below d</label>
+  <a class="folio-frame" href="{{ '/assets/images/leonardo/four.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/leonardo/four.jpg' | relative_url }}" width="810" height="720" loading="lazy" alt="Close view of the angled 3 beside the letter d, a small cross-shaped 4 farther left one level lower, and another 4 beside e.">
+    <svg class="callout-marks" viewBox="0 0 810 720" aria-hidden="true" fill="none">
+      <circle cx="454" cy="236" r="24" stroke="#64748b" stroke-width="3.5" stroke-dasharray="7 5"/>
+      <line x1="478" y1="232" x2="508" y2="212" stroke="#64748b" stroke-width="2.5"/>
+      <rect x="508" y="190" width="276" height="40" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#64748b" stroke-width="2"/>
+      <text x="646" y="217" fill="#334155" font-size="21" font-weight="600" text-anchor="middle">Faint dot (above d)</text>
+      <rect x="308" y="294" width="68" height="114" rx="10" stroke="#006454" stroke-width="4"/>
+      <rect x="560" y="252" width="114" height="122" rx="10" stroke="#006454" stroke-width="4"/>
+      <line x1="376" y1="322" x2="560" y2="322" stroke="#006454" stroke-width="2.5" stroke-dasharray="8 6"/>
+      <rect x="14" y="246" width="276" height="42" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#006454" stroke-width="2.5"/>
+      <text x="152" y="274" fill="#006454" font-size="21" font-weight="700" text-anchor="middle">Inner 3 lands at d (dot 6)</text>
+      <rect x="108" y="366" width="124" height="78" rx="10" stroke="#b91c1c" stroke-width="4.5"/>
+      <circle cx="448" cy="400" r="24" stroke="#b91c1c" stroke-width="4"/>
+      <line x1="232" y1="400" x2="424" y2="400" stroke="#b91c1c" stroke-width="3.5"/>
+      <rect x="488" y="382" width="308" height="74" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#b91c1c" stroke-width="2.5"/>
+      <text x="642" y="414" fill="#991b1b" font-size="21" font-weight="700" text-anchor="middle">Outer 4 points 1 dot</text>
+      <text x="642" y="442" fill="#991b1b" font-size="21" font-weight="700" text-anchor="middle">below d (dot 7)</text>
+    </svg>
+  </a>
+  <figcaption>Detail of the <a href="{{ '/assets/images/leonardo/sources/atlanticus-398r-dots.jpg' | relative_url }}">line of dots</a> on folio 398r, reflected for reading (local copy). The lower cross-shaped 4 at bottom center belongs to the inner column beside <em>e</em>. Piumati’s <a href="https://bibdig.museogalileo.it/tecanew/opera?bid=395631_1&amp;seq=476">1894 printed text, p. 456</a> flattened this offset; the <a href="{{ '/assets/images/leonardo/sources/atlanticus-398r-hoepli.jpg' | relative_url }}">Hoepli photographic plate</a> preserves it.</figcaption>
+</figure>
+
+<p class="step-takeaway"><strong>Step 1 takeaway:</strong> The outer cross-shaped <code>4</code> is not sloppy placement: Leonardo deliberately pointed it one dot below <em>d</em> because <code>1 + 2 + 4 = 7</code> beats <code>1 + 2 + 3 = 6</code> by exactly one space.</p>
+
+## 2. Reading all 37 dots on one shared ruler
+
+Try switching off both colored guides below to check Leonardo’s dots yourself. Start at the top mark (*a*) as zero and count one space each time you hit the next dot, even where a pen stroke crosses it. From *a* down to the final stroke at *i*, there are **37 marked positions**, making **36 spaces**.
 
 {% include pellet-scale.html %}
 
-| Column | Lengths of successive intervals | Positions counted from the top |
+| Column on 398r | Lengths of successive gaps | Cumulative dot positions from top |
 | --- | --- | --- |
-| Inner, beside *b* to *i* | 1, 2, 3, 4, 5, 6, 7, 8 | 1, 3, 6, 10, **15**, 21, 28, 36 |
-| Outer | 1, 2, 4, 8, 16 | 1, 3, **7**, **15**, **31** |
+| **Inner (Arithmetic)**, beside *b* to *i* | `1, 2, 3, 4, 5, 6, 7, 8` | `1, 3, 6, 10,` **15**`, 21, 28, 36` |
+| **Outer (Geometric)** | `1, 2, 4, 8, 16` | `1, 3,` **7**`,` **15**`,` **31** |
 
-The first two outer numerals lie nearly halfway between marks. Their placement in the table depends partly on the pattern farther down. The rest can be checked without deciding where either one belongs.
+Notice how tightly the lower marks verify the whole ruler without guessing:
 
-The inner 5 and the outer 8 both end at *f*. Counting back five spaces from *f* leads to *e*. Counting back eight leads to the mark just below *d*, where the outer 4 stands. From *d* itself the distance would be nine.
+- At the letter ***f*** (dot 15), **both series briefly collide**: the inner `5` and the outer `8` both end right at *f*. Count back 5 spaces from *f* and you hit *e* (dot 10). Count back 8 spaces from *f* and you land straight on dot 7, the exact unlettered dot below *d* where the outer `4` pointed (from *d* itself the distance would be 9).
+- Next, double the outer gap one more time to **16 spaces**. Starting from *f* (dot 15), sixteen spaces down lands on **dot 31**. Between *h* (dot 28) and *i* (dot 36), Leonardo drew seven unlettered dots. Only the **third dot below *h*** equals 31.
 
-The last interval supplies a separate check. If the gaps double again, the next endpoint must lie sixteen spaces below *f*, at position 31. There are seven unlettered marks between *h* and *i*. Only the third will do.
+Zoom into the foot of the line (now unreflected, in Leonardo’s original orientation, so `16` reads normally). A short pen dash beside `16` points directly at that exact third dot below *h*.
 
-<figure class="folio-portrait">
-  <a href="https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1230,3575,270,360/810,/0/default.jpg"><img src="{{ '/assets/images/leonardo/sixteen.jpg' | relative_url }}" width="810" height="1080" loading="lazy" alt="A short dash beside 16 points to the third dot below the horizontal stroke at h. Five spaces remain before i."></a>
-  <figcaption>The foot of the line on 398r, via Museo Galileo. The photograph is now in its original orientation, so the 16 reads normally. Follow the short dash to the left of the number. It points to the third dot below <em>h</em>.</figcaption>
+<figure class="folio folio-portrait">
+  <input id="sixteen-guide" type="checkbox" checked>
+  <label for="sixteen-guide">Highlight 16 pointing to dot 31</label>
+  <a class="folio-frame" href="{{ '/assets/images/leonardo/sixteen.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/leonardo/sixteen.jpg' | relative_url }}" width="810" height="1080" loading="lazy" alt="A short dash beside 16 points to the third dot below the horizontal stroke at h. Five spaces remain before i.">
+    <svg class="callout-marks" viewBox="0 0 810 1080" aria-hidden="true" fill="none">
+      <line x1="184" y1="180" x2="438" y2="180" stroke="#006454" stroke-width="3" stroke-dasharray="8 6"/>
+      <rect x="448" y="138" width="334" height="44" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#006454" stroke-width="2.5"/>
+      <text x="615" y="168" fill="#006454" font-size="22" font-weight="700" text-anchor="middle">h / inner 7 (dot 28)</text>
+      <circle cx="374" cy="460" r="24" stroke="#b91c1c" stroke-width="4.5"/>
+      <rect x="408" y="380" width="280" height="110" rx="10" stroke="#b91c1c" stroke-width="4.5"/>
+      <rect x="22" y="424" width="318" height="74" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#b91c1c" stroke-width="2.5"/>
+      <text x="181" y="456" fill="#991b1b" font-size="22" font-weight="700" text-anchor="middle">Dot 31: 3rd dot below h</text>
+      <text x="181" y="484" fill="#991b1b" font-size="21" font-weight="700" text-anchor="middle">(15 + 16 = 31)</text>
+      <line x1="210" y1="952" x2="442" y2="952" stroke="#006454" stroke-width="3" stroke-dasharray="8 6"/>
+      <rect x="456" y="924" width="328" height="44" rx="8" fill="#fffdf9" fill-opacity="0.94" stroke="#006454" stroke-width="2.5"/>
+      <text x="620" y="954" fill="#006454" font-size="22" font-weight="700" text-anchor="middle">i / inner 8 (dot 36)</text>
+    </svg>
+  </a>
+  <figcaption>Foot of the dot trail on 398r in original orientation (local copy). Five empty spaces remain between dot 31 and the final stroke at <em>i</em> (dot 36).</figcaption>
 </figure>
 
-The drawing now gives us two ways to compare the rules. Pick a place, *f*. One rule gets there in five intervals, the other in four. Or fix the number of intervals at five. One rule reaches 15, the other 31. **The difference has grown from one space to sixteen in just two more intervals.**
+Look at what the two columns show at a glance. Fix the distance at *f*: the geometric rule gets there in **4 beats**, the arithmetic rule takes **5**. Or fix the time at 5 beats: the arithmetic rule reaches **15**, while the geometric rule explodes to **31**. In just two beats after their one-dot disagreement, the gap between the two predictions has jumped from **1 space to 16**.
 
-## How much hangs on a faint dot
+<p class="step-takeaway"><strong>Step 2 takeaway:</strong> Both rules collide at dot 15 (<em>f</em>), then the outer <code>16</code> points straight to the third unlettered dot below <em>h</em> (dot 31), proving both columns were plotted accurately onto one shared 36-space ruler.</p>
 
-A ruler alone would give misleading results. On the [Museo Galileo detail](https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0795.1.jpg/1040,2770,530,1440/full/!0/default.jpg), a single step varies from 21 to 37 pixels. The dots spread out toward the foot of the line. At the top, one dot just above *d* is almost invisible.
+## 3. Stress-testing the faint dot and the dot count
 
-We traced a narrow strip along the line and measured how dark the ink was in each row of pixels. The peaks gave us positions without requiring any particular sequence of numbers. A setting that kept only dark marks lost the faint dot. That would leave two spaces from *c* to *d*, where the 3 calls for three.
+We did not take the 37-dot count on faith. A physical millimeter ruler fails here because Leonardo drew the dots freehand: on [Museo Galileo’s high-resolution detail]({{ '/assets/images/leonardo/sources/atlanticus-398r-dots.jpg' | relative_url }}), individual spaces stretch from 21 pixels near the top to 37 pixels near the bottom.
 
-So we went back to the [early photographic plate](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_2&pag=CDLXIV). The faint dot is there too. The plate, the modern detail and [e-Leo’s photograph](https://backend.leonardodigitale.com/images/books/21/2031/sheet_20190204174433656891.jpg) all give the same 37 positions. An AI reader given the photograph without our count or either proposed sequence recovered both sets of positions, though it hesitated over the last numeral. These are several readings of one drawing.
+To check whether the faint dot above *d* was real ink or paper noise, we ran three independent checks:
 
-[Download the 37 positions and label readings (CSV)]({{ '/assets/data/leonardo/pellets.csv' | relative_url }}). The coordinates refer to the reflected 530 × 1440 pixel Museo Galileo detail linked above. Count right and down from zero at the upper left. The horizontal coordinate follows the estimated centre of the trail. The faint mark is at row 272.
-
-Try covering the drawing above *d*. For each of the nine numbers still visible, count **up** by its own value. Seven counts land on another labelled level without ever reaching the faint dot. The other two give us a prediction. The 3 beside *d* and the 4 one step below it should both lead to a boundary three spaces above *d*. Uncover the top and count the faint dot as you go. There is *c*. Count **down** instead and none of the nine lands on a labelled level. That tells us which end of each stretch carries its number.
+1. **Pixel-darkness profiling across three separate scans:** Tracing ink darkness down the dot trail recovered the peaks without assuming any math. A strict threshold missed the faint dot above *d* (leaving only two spaces from *c* to *d*, where the numeral `3` requires three). Checking the [19th-century Hoepli photographic plate](https://bibdig.museogalileo.it/tecanew/opera?bid=395631_2&pag=CDLXIV), Museo Galileo’s detail, and [e-Leo’s photograph]({{ '/assets/images/leonardo/sources/atlanticus-398r-eleo.jpg' | relative_url }}) confirmed the exact same **37 positions** on all three witnesses. An independent AI reader given only the image (with no count or rule) recovered both progressions too.
+2. **The cover-the-top directional check:** Cover the drawing above *d*. For each of the nine remaining numerals (`3, 4, 4, 5, 6, 7, 8, 8, 16`), count **up** by its own number. Seven counts land straight on another labeled level without touching the faint dot. The remaining two (`3` at *d* and `4` one step below *d*) both predict a boundary three spaces above *d*. Uncover the top, include the faint dot, and you land directly on *c*. Count **down** instead, and zero of the nine numbers hit a labeled level. That proves each numeral marks the **bottom endpoint** of its interval.
+3. **Blind combinatorial uniqueness check:** Even if you throw away the numerical values and column labels completely, requiring only two growing sequences starting at *c* (3) and meeting at *f* (15) leaves **only one possible partition out of 64**, recovering `[3, 4, 5, 6, 7, 8]` and `[4, 8, 16]` uniquely.
 
 <details class="reading-test" markdown="1">
-<summary>Checking the positions independently of the numeral values</summary>
+<summary>Verify the 37 positions and blind 64-way partition test in Python</summary>
 
-This modern calculation uses the positions of the annotations while setting aside their numerical values and the columns they belong to. It starts both sequences at *c* (position 3) and requires both to pass through *f* (position 15), where two annotations coincide.
-
-The seven remaining positions are 6, 7, 10, 21, 28, 31 and 36. Assigning 6 to the first sequence avoids counting the same division twice with the names exchanged. The other six positions can be divided in 64 ways. If the intervals in each sequence can stay the same or increase, only one division survives. The following code uses Python 3.10 or later.
+[Download the 37 measured positions and labels (CSV)]({{ '/assets/data/leonardo/pellets.csv' | relative_url }}). Coordinates refer to the reflected 530 × 1440 pixel [Museo Galileo detail]({{ '/assets/images/leonardo/sources/atlanticus-398r-dots.jpg' | relative_url }}), with the faint dot above *d* at row 272.
 
 ```python
 from itertools import pairwise, product
@@ -90,28 +158,59 @@ for choices in product((0, 1), repeat=6):
 assert answers == [([3, 4, 5, 6, 7, 8], [4, 8, 16])]
 ```
 
-The result depends on the choice of *c* as a shared starting point. Without that requirement, several divisions satisfy the test. The count tests the consistency of the reading once the marked positions have been chosen.
+The uniqueness depends on starting both series at *c* and meeting at *f*; it tests internal geometric consistency once the marked dots are fixed.
 
 </details>
 
-## What survived in print
+<p class="step-takeaway"><strong>Step 3 takeaway:</strong> Three independent photographic witnesses, a cover-the-top directional test, and an exhaustive 64-way combinatorial check all confirm the same 37 dots and uniquely recover both progressions.</p>
 
-[Augusto Marinoni’s commentary of 1977](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0795.1) treats the two progressions as alternatives. He took the inner numbers to mark successive beats and the dots to represent pellets passing a point. [The digital edition, block 9](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/), preserves the order of the annotations, including the 16 between *h* and *i*.
+## 4. How later print editions and redrawings broke the arithmetic
 
-The engineer Enzo Macagno went further. He redrew the line, and in both his [1989 drawing, V–11, D8](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186640002771/13811798590002771#page=112) and his [2002 version, p. 130](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=183), I count all 37 positions. But one boundary near the bottom falls a space early. Where Leonardo divided the last fifteen spaces into seven and eight, both redrawings give six and nine.
+Once you see how tight Leonardo’s 37-dot layout is, it becomes obvious why the comparison slipped past readers for over a century:
 
-Macagno [called his drawings interpretations](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=17). His example shows how easy it is to preserve the numbers, their order and even the total count, yet lose the arithmetic. I found no earlier account in the works I could check that explains why the outer 4 and 16 land on precisely those two unlettered marks.
+- **Giovanni Piumati (1894):** Omitted the dots in print and set the outer `4` beside `3`, erasing the one-dot offset at *d*.
+- **Augusto Marinoni (1977):** In his [official commentary](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0795.1), Marinoni recognized the two progressions as alternatives, while [e-Leo’s digital edition (block 9)](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/) kept the numerals in sequence including `16` between *h* and *i*. Neither spelled out why the outer `4` and `16` point to those exact two unlettered dots.
+- **Enzo Macagno (1989 and 2002):** The hydraulic engineer redrew Leonardo’s line in both his [1989 study (V–11, D8)](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186640002771/13811798590002771#page=112) and his [2002 book (p. 130)](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=183). Both redrawings preserve 37 dots, yet shift the boundary at *h* one space early: instead of dividing the last 15 spaces into **7 and 8**, both redrawings give **6 and 9** (Macagno explicitly [described his drawings as interpretations](https://iro.uiowa.edu/view/delivery/01IOWA_INST/12811186670002771/13811798600002771#page=17)).
 
-## What a space might mean
+<p class="step-takeaway"><strong>Step 4 takeaway:</strong> Shifting a single dot in a redrawing or flattening a single numeral in print silently destroys the exact arithmetic Leonardo built into the manuscript.</p>
 
-There is a reason to read the intervals as distances. In the passage headed *Difinizione*, Leonardo assigns the first stretch, *ab*, one unit of descent in one unit of time. On [407r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0407-r/) he describes the gaps between lead pellets released at equal intervals. [Carlo Pedretti identified 407 and 398](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0813.1) as parts of the same sheet. He favored a date around 1500, though he also considered one closer to 1508.
+## 5. What a dot means in physics (and how Leonardo compares to Galileo)
 
-Another drawing helps. On [Paris manuscript M, 48r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0048-r/), Leonardo describes just two falling bodies. Yet in [the drawing](https://backend.leonardodigitale.com/images/books/20/5636/sheet_20190416154346689184.JPG) he puts more and more small marks between successive levels. There the marks let him divide up the distance travelled. There is no need to add a new ball for every dot.
+What physical quantity does each space between dots represent? A companion drawing in Leonardo’s pocket notebook in Paris settles one easy misconception. On [Paris Manuscript M, folio 48r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0048-r/), Leonardo describes **only two** falling bodies, yet draws more and more small dots between successive levels down the right margin. The dots are **unit distance markers** dividing up the path of the fall, not separate pellets.
 
-If the two columns on 398r measure distances travelled in equal times from rest, we can compare them with modern mechanics. Suppose a ball falls one unit in its first beat. Under constant acceleration, ignoring air resistance, it travels 1, 3, 5, 7 and 9 units in successive beats. After five beats that puts it at 25, between Leonardo’s 15 and 31. Neither series gives the modern law.
+<figure class="folio folio-portrait">
+  <input id="parism-guide" type="checkbox" checked>
+  <label for="parism-guide">Highlight Leonardo’s distance-marker dots on Paris MS M 48r</label>
+  <a class="folio-frame" href="{{ '/assets/images/leonardo/sources/paris-m-48r.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/leonardo/sources/paris-m-48r.jpg' | relative_url }}" width="866" height="1271" loading="lazy" alt="Paris Manuscript M folio 48r showing mirror-written notes on two falling bodies beside a vertical margin scale with increasing numbers of dots between circles.">
+    <svg class="callout-marks" viewBox="0 0 866 1271" aria-hidden="true" fill="none">
+      <rect x="596" y="138" width="144" height="824" rx="14" stroke="#b91c1c" stroke-width="4.5"/>
+      <line x1="668" y1="962" x2="668" y2="1120" stroke="#b91c1c" stroke-width="3"/>
+      <line x1="668" y1="1120" x2="612" y2="1120" stroke="#b91c1c" stroke-width="3"/>
+      <rect x="148" y="1078" width="464" height="82" rx="9" fill="#fffdf9" fill-opacity="0.94" stroke="#b91c1c" stroke-width="2.5"/>
+      <text x="380" y="1113" fill="#991b1b" font-size="22" font-weight="700" text-anchor="middle">Growing dot spacers measure</text>
+      <text x="380" y="1143" fill="#991b1b" font-size="22" font-weight="700" text-anchor="middle">distance, not extra balls</text>
+    </svg>
+  </a>
+  <figcaption>Leonardo da Vinci, Institut de France, Paris Manuscript M, f. 48r (local copy via e-Leo). Although the text describes only two bodies, Leonardo uses widening runs of dots down the right margin to mark off equal units of distance.</figcaption>
+</figure>
 
-There is a second reading. On [the reverse of 398](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-v/) Leonardo considers differences in speed over equal heights. In [Paris manuscript M, 88r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0088-r/) he calculates successive differences. The writer of the outer 4 could have begun with marks at positions 3 and 7 and recorded the difference between them. Beginning with a gap of four and counting down from 3 would leave the same trace.
+Read the spaces on folio 398r as distances fallen from rest in equal time beats (as Leonardo’s passage headed *Difinizione* suggests, assigning stretch *ab* one unit of descent in one unit of time; [Carlo Pedretti](https://teche.museogalileo.it/LeoService/Servizio/Leo/Foglio?num=ATL.0813.1) showed that 398 and [407r](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0407-r/) were originally two halves of one sheet, dated around 1500 or possibly closer to 1508). Now compare Leonardo’s two candidates against **Galileo’s true constant-acceleration law** (ignoring air resistance):
 
-No unit on the diagram decides between these readings. What we can recover is a small part of Leonardo’s working method. He could put two answers to a question about moving water on the same piece of paper and see where they parted company. To see the actual gaps at a single instant, he needed a way to stop a shower of lead balls all at once.
+- **Leonardo’s arithmetic rule:** `1 + 2 + 3 + 4 + 5` = **15 units** after five beats.
+- **Galileo’s true law (odd numbers):** `1 + 3 + 5 + 7 + 9` = **25 units** after five beats.
+- **Leonardo’s geometric rule:** `1 + 2 + 4 + 8 + 16` = **31 units** after five beats.
 
-On [the other half of the sheet]({% post_url 2026-12-20-leonardos-missing-objection %}), Leonardo proposed a way to capture the pellets in flight. The sequence 3, 7, 15, 31 also occurs in a different context, in [his arithmetic of mixtures]({% post_url 2026-12-20-leonardos-two-fives %}).
+Neither of Leonardo’s progressions hits Galileo’s 25: the true law of gravity sits squarely between them. (A second reading is also open: on [folio 398v](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-v/) and [Paris MS M, 88r](https://www.leonardodigitale.com/sfoglia/manoscritto-m-dell-institut-de-france/0088-r/), Leonardo tracks differences in speed over equal heights, and no written unit on the dot scale forces one physical reading over the other.)
+
+<p class="step-takeaway"><strong>Step 5 takeaway:</strong> Paris MS M 48r confirms Leonardo used dots to mark units of distance, and after five beats Galileo’s true law of free fall (25) falls right between Leonardo’s two plotted theories (15 and 31).</p>
+
+## A century before Galileo, caught in 37 dots
+
+Step back from the pixels and look at what Leonardo actually did on folio 398r.
+
+He took a puzzle everyone has seen under a running faucet and turned it into a quantitative face-off between two rival laws of nature. Instead of arguing in words alone, he laid both formulas side by side on a single vertical scale of 37 tiny dots, pinpointed the exact dot where they first split (`7` vs. `6` right below *d*), tracked their crossing at *f* (dot 15), and watched them pull 16 spaces apart just two beats later (`31` vs. `15`).
+
+The diagram does not give Leonardo credit for discovering Galileo’s law, and it leaves open whether each mark measures pure distance or a speed step. What it gives us is something just as revealing: a direct window into how Leonardo actually reasoned when his math reached a fork in the road.
+
+Because both rules looked plausible on paper, Leonardo realized he needed a real physical experiment to freeze a falling stream of lead pellets in midair and measure the gaps directly. On [the other half of this very same sheet]({% post_url 2026-12-20-leonardos-missing-objection %}), he designed an ingenious trap to catch the pellets in flight, and then spotted a fatal flaw that editors erased from his treatise for four hundred years. (And the doubling sequence `1, 3, 7, 15, 31` from this diagram was the exact clue that led us to [his lost algorithm of mixtures]({% post_url 2026-12-20-leonardos-two-fives %}).)

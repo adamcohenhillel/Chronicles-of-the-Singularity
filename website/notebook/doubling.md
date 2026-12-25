@@ -7,7 +7,7 @@ permalink: /notebook/doubling/
 topics: [History, Mathematics, Physics]
 ---
 
-In [the margin of 407r](https://teche.museogalileo.it/iiif/2/Codici__ATL__z__ATL.0813.1.jpg/1080,3570,2090,720/full/270/default.jpg) Leonardo begins with 1 and doubles it twenty-nine times. The final number is correct. Beneath it, [the transcription](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0407-r/) reads *150 migliara di miglia*, or 150 thousand miles. The next line appears to mention a *braccio*, a unit of length.
+In [the margin of 407r]({{ '/assets/images/leonardo/sources/atlanticus-407r-doubling.jpg' | relative_url }}) Leonardo begins with 1 and doubles it twenty-nine times. The final number is correct. Beneath it, [the transcription](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0407-r/) reads *150 migliara di miglia*, or 150 thousand miles. The next line appears to mention a *braccio*, a unit of length.
 
 The [other half of the original sheet](https://www.leonardodigitale.com/sfoglia/codice-atlantico/0398-r/) discusses how fast the gaps between falling pellets grow. It gives a useful conversion. One million braccia amount to about 333 miles. At 3,000 braccia to the mile, the last two lines of the doubling table would represent roughly 89,478 and 178,957 miles.
 

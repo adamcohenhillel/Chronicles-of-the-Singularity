@@ -7,9 +7,9 @@ permalink: /notebook/musician/
 topics: [History, Music]
 ---
 
-Look at [the paper in the sitter’s hand](https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonardo_da_Vinci_-_Portrait_of_a_Musician_-_Pinacoteca_Ambrosiana_%28sheet_music_crop%29.jpg). The clearest group descends one step at a time. In [Marco Bizzarini’s reading, pp. 272–75](https://www.examenapium.it/meri/leonardo/Bizzarini2014.pdf#page=7), the melody then leaps up a fifth and rises another third. The rhythm and the signs farther along the staff are harder to read.
+Look at [the paper in the sitter’s hand]({{ '/assets/images/leonardo/sources/musician-sheet-music.jpg' | relative_url }}). The clearest group descends one step at a time. In [Marco Bizzarini’s reading, pp. 272–75](https://www.examenapium.it/meri/leonardo/Bizzarini2014.pdf#page=7), the melody then leaps up a fifth and rises another third. The rhythm and the signs farther along the staff are harder to read.
 
-A promising comparison is in [Petrucci’s 1508 print of music by Josquin](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00072012_00050/1748,1838,1759,513/full/0/default.jpg). Four upward stems stand between two open, stemless notes. The eye recognizes the shape immediately. But the continuation differs. [Suzanne Clercx-Lejeune’s 1972 article](https://www.examenapium.it/meri/leonardo/Clercx-Leieune1972.pdf#page=13) actually compares several passages across different voices. The resemblance recurs even within one piece.
+A promising comparison is in [Petrucci’s 1508 print of music by Josquin]({{ '/assets/images/leonardo/sources/petrucci-1508-josquin.jpg' | relative_url }}). Four upward stems stand between two open, stemless notes. The eye recognizes the shape immediately. But the continuation differs. [Suzanne Clercx-Lejeune’s 1972 article](https://www.examenapium.it/meri/leonardo/Clercx-Leieune1972.pdf#page=13) actually compares several passages across different voices. The resemblance recurs even within one piece.
 
 ## What could settle it
 
