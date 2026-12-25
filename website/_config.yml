@@ -12,6 +12,11 @@ baseurl: ""
 author:
   name: Adam Cohen Hillel
   github: adamcohenhillel
+  twitter: adamcohenhillel
+
+twitter:
+  username: adamcohenhillel
+  card: summary_large_image
 
 repository: adamcohenhillel/Chronicles-of-the-Singularity
 research_url: "https://github.com/adamcohenhillel/Chronicles-of-the-Singularity/tree/main/research"
@@ -46,10 +51,17 @@ feed:
 defaults:
   - scope:
       path: ""
+    values:
+      image:
+        path: /assets/images/og-home.jpg
+        width: 1200
+        height: 630
+        alt: "Chronicles of the Singularity"
+  - scope:
+      path: ""
       type: "posts"
     values:
       layout: "post"
-      author: "Adam Cohen Hillel"
 
 exclude:
   - Gemfile
