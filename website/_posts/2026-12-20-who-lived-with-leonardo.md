@@ -1,6 +1,6 @@
 ---
 title: "Finding Leonardo’s “Jacopo the German”: the painter who lived with him during the Battle of Anghiari"
-date: 2026-12-25 12:00:00 +0000
+date: 2026-12-20 12:00:00 +0000
 description: "In the summer of 1504, while Leonardo da Vinci was designing his lost Battle of Anghiari, a man he called Iacopo tedesco moved into his house. Tracing notebooks, German court books, and Florentine archives identifies him as Jacopo d’Alessandro del Tedesco."
 topics: [History]
 tags: [Leonardo, Florence]
